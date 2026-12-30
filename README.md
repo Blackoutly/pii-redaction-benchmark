@@ -113,6 +113,7 @@ Only results measured in the same way can be compared. If the documents or the w
 ## What to keep in mind
 
 - Our final set was made by us, and almost all of its kinds are ones Blackoutly looks for and some of them other programs do not, so it favours our program.
+- Our final set has no documents from Canada, Iceland, Russia or the United States. Blackoutly looks for the data of these countries too, but they are still in beta.
 - We measured with it five times, but did not correct the program by its errors.
 - Made-up documents are tidier than real ones. In real documents, above all in old scans, less is found.
 - bards.ai, OpenAI Privacy Filter and Presidio find personal data in text. They are not whole programs for removing it from a document.
