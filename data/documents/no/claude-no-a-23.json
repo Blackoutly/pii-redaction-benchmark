@@ -1,0 +1,156 @@
+{
+ "id": "claude-no-a-23",
+ "country": "no",
+ "values": [
+  {
+   "start": 22,
+   "end": 41,
+   "kind": "NAME"
+  },
+  {
+   "start": 43,
+   "end": 53,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 69,
+   "end": 81,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 86,
+   "end": 105,
+   "kind": "NAME"
+  },
+  {
+   "start": 107,
+   "end": 114,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 130,
+   "end": 142,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 159,
+   "end": 190,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 248,
+   "end": 261,
+   "kind": "DATE"
+  },
+  {
+   "start": 402,
+   "end": 407,
+   "kind": "NAME"
+  },
+  {
+   "start": 461,
+   "end": 488,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 596,
+   "end": 604,
+   "kind": "PLATE"
+  },
+  {
+   "start": 624,
+   "end": 641,
+   "kind": "VIN"
+  },
+  {
+   "start": 729,
+   "end": 747,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 755,
+   "end": 763,
+   "kind": "NAME"
+  },
+  {
+   "start": 816,
+   "end": 841,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 898,
+   "end": 906,
+   "kind": "PLATE"
+  },
+  {
+   "start": 926,
+   "end": 943,
+   "kind": "VIN"
+  },
+  {
+   "start": 973,
+   "end": 985,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1006,
+   "end": 1016,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1044,
+   "end": 1051,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1120,
+   "end": 1128,
+   "kind": "NAME"
+  },
+  {
+   "start": 1140,
+   "end": 1150,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1209,
+   "end": 1214,
+   "kind": "NAME"
+  },
+  {
+   "start": 1396,
+   "end": 1403,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1404,
+   "end": 1418,
+   "kind": "NAME"
+  },
+  {
+   "start": 1482,
+   "end": 1519,
+   "kind": "DATE"
+  },
+  {
+   "start": 1520,
+   "end": 1536,
+   "kind": "NAME"
+  },
+  {
+   "start": 1556,
+   "end": 1572,
+   "kind": "NAME"
+  },
+  {
+   "start": 1618,
+   "end": 1632,
+   "kind": "NAME"
+  },
+  {
+   "start": 1642,
+   "end": 1656,
+   "kind": "NAME"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "id": "claude-ro-a-07",
+ "country": "ro",
+ "values": [
+  {
+   "start": 133,
+   "end": 142,
+   "kind": "DATE"
+  },
+  {
+   "start": 172,
+   "end": 192,
+   "kind": "NAME"
+  },
+  {
+   "start": 198,
+   "end": 211,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 227,
+   "end": 237,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 249,
+   "end": 314,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 324,
+   "end": 339,
+   "kind": "PHONE"
+  },
+  {
+   "start": 346,
+   "end": 375,
+   "kind": "IBAN"
+  },
+  {
+   "start": 473,
+   "end": 479,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 489,
+   "end": 499,
+   "kind": "DATE"
+  },
+  {
+   "start": 531,
+   "end": 557,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 563,
+   "end": 568,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 589,
+   "end": 598,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 612,
+   "end": 637,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 649,
+   "end": 660,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 687,
+   "end": 700,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 725,
+   "end": 739,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 761,
+   "end": 771,
+   "kind": "DATE"
+  },
+  {
+   "start": 801,
+   "end": 814,
+   "kind": "NAME"
+  },
+  {
+   "start": 816,
+   "end": 830,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 855,
+   "end": 862,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 885,
+   "end": 894,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 931,
+   "end": 940,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 959,
+   "end": 966,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1126,
+   "end": 1129,
+   "kind": "DATE"
+  },
+  {
+   "start": 1422,
+   "end": 1429,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1604,
+   "end": 1614,
+   "kind": "DATE"
+  },
+  {
+   "start": 1615,
+   "end": 1628,
+   "kind": "NAME"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "claude-lt-a-14",
+ "country": "lt",
+ "values": [
+  {
+   "start": 136,
+   "end": 158,
+   "kind": "DATE"
+  },
+  {
+   "start": 168,
+   "end": 186,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 187,
+   "end": 206,
+   "kind": "NAME"
+  },
+  {
+   "start": 284,
+   "end": 298,
+   "kind": "DATE"
+  },
+  {
+   "start": 333,
+   "end": 355,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 423,
+   "end": 439,
+   "kind": "NAME"
+  },
+  {
+   "start": 447,
+   "end": 470,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 501,
+   "end": 509,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 587,
+   "end": 594,
+   "kind": "PLATE"
+  },
+  {
+   "start": 600,
+   "end": 617,
+   "kind": "VIN"
+  },
+  {
+   "start": 681,
+   "end": 698,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 758,
+   "end": 778,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 815,
+   "end": 823,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 824,
+   "end": 840,
+   "kind": "NAME"
+  },
+  {
+   "start": 912,
+   "end": 947,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 983,
+   "end": 1018,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1042,
+   "end": 1048,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1062,
+   "end": 1073,
+   "kind": "NAME"
+  },
+  {
+   "start": 1083,
+   "end": 1089,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1213,
+   "end": 1225,
+   "kind": "NAME"
+  },
+  {
+   "start": 1322,
+   "end": 1334,
+   "kind": "DATE"
+  },
+  {
+   "start": 1518,
+   "end": 1530,
+   "kind": "NAME"
+  },
+  {
+   "start": 1555,
+   "end": 1566,
+   "kind": "NAME"
+  },
+  {
+   "start": 1568,
+   "end": 1578,
+   "kind": "DATE"
+  }
+ ]
+}

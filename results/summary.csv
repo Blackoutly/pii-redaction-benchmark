@@ -1,0 +1,66 @@
+dataset,program,counted,texts,values,found,percent
+Final measurement (ours),Blackoutly with AI,all kinds,1242,24424,22338,91.5
+Final measurement (ours),Blackoutly with AI,main kinds,1242,10891,10641,97.7
+Final measurement (ours),Blackoutly without AI,all kinds,1242,24424,20807,85.2
+Final measurement (ours),Blackoutly without AI,main kinds,1242,10891,10205,93.7
+Final measurement (ours),bards.ai v3,all kinds,1242,24424,13238,54.2
+Final measurement (ours),bards.ai v3,main kinds,1242,10891,9780,89.8
+Final measurement (ours),OpenAI Privacy Filter,all kinds,1242,24424,8947,36.6
+Final measurement (ours),OpenAI Privacy Filter,main kinds,1242,10891,6451,59.2
+Final measurement (ours),Microsoft Presidio,all kinds,1242,24424,7884,32.3
+Final measurement (ours),Microsoft Presidio,main kinds,1242,10891,6610,60.7
+REDACT,Blackoutly with AI,all kinds,4076,33169,30698,92.5
+REDACT,Blackoutly with AI,main kinds,4076,26758,25768,96.3
+REDACT,Blackoutly without AI,all kinds,4076,33169,28764,86.7
+REDACT,Blackoutly without AI,main kinds,4076,26758,25163,94.0
+REDACT,bards.ai v3,all kinds,4076,33169,26621,80.3
+REDACT,bards.ai v3,main kinds,4076,26758,24671,92.2
+REDACT,OpenAI Privacy Filter,all kinds,4076,33169,24392,73.5
+REDACT,OpenAI Privacy Filter,main kinds,4076,26758,22720,84.9
+REDACT,Microsoft Presidio,all kinds,4076,33169,21241,64.0
+REDACT,Microsoft Presidio,main kinds,4076,26758,20101,75.1
+CLARIN-LT,Blackoutly with AI,all kinds,109,2213,1722,77.8
+CLARIN-LT,Blackoutly without AI,all kinds,109,2213,1626,73.5
+DialogPII,Blackoutly with AI,all kinds,1168,19969,14488,72.6
+DialogPII,Blackoutly without AI,all kinds,1168,19969,12145,60.8
+Universal NER,Blackoutly with AI,all kinds,527,2719,2461,90.5
+Universal NER,Blackoutly without AI,all kinds,527,2719,1978,72.7
+VESTIGE,Blackoutly with AI,all kinds,508,2840,2427,85.5
+VESTIGE,Blackoutly without AI,all kinds,508,2840,2298,80.9
+DocPII,Blackoutly with AI,all kinds,1101,8448,7827,92.6
+DocPII,Blackoutly without AI,all kinds,1101,8448,6360,75.3
+PrivacyBench+ messages,Blackoutly with AI,all kinds,2558,4229,1996,47.2
+PrivacyBench+ documents,Blackoutly with AI,all kinds,291,7749,6605,85.2
+PrivacyBench+ messages,Blackoutly without AI,all kinds,2558,4229,1683,39.8
+PrivacyBench+ documents,Blackoutly without AI,all kinds,291,7749,5989,77.3
+Robust-PII,Blackoutly with AI,all kinds,5000,13486,11190,83.0
+Robust-PII,Blackoutly without AI,all kinds,5000,13486,8720,64.7
+cv-pii-bench,Blackoutly with AI,all kinds,40,379,304,80.2
+cv-pii-bench,Blackoutly without AI,all kinds,40,379,241,63.6
+CLARIN-LT,bards.ai v3,all kinds,109,2213,1108,50.1
+CLARIN-LT,OpenAI Privacy Filter,all kinds,109,2213,207,9.4
+CLARIN-LT,Microsoft Presidio,all kinds,109,2213,1329,60.1
+DialogPII,bards.ai v3,all kinds,1168,19969,13265,66.4
+DialogPII,OpenAI Privacy Filter,all kinds,1168,19969,7569,37.9
+DialogPII,Microsoft Presidio,all kinds,1168,19969,11353,56.9
+Universal NER,bards.ai v3,all kinds,527,2719,1939,71.3
+Universal NER,OpenAI Privacy Filter,all kinds,527,2719,676,24.9
+Universal NER,Microsoft Presidio,all kinds,527,2719,2548,93.7
+VESTIGE,bards.ai v3,all kinds,508,2840,2304,81.1
+VESTIGE,OpenAI Privacy Filter,all kinds,508,2840,2170,76.4
+VESTIGE,Microsoft Presidio,all kinds,508,2840,1747,61.5
+DocPII,bards.ai v3,all kinds,1101,8448,8301,98.3
+DocPII,OpenAI Privacy Filter,all kinds,1101,8448,7058,83.5
+DocPII,Microsoft Presidio,all kinds,1101,8448,5025,59.5
+PrivacyBench+ messages,bards.ai v3,all kinds,2558,4229,2660,62.9
+PrivacyBench+ messages,OpenAI Privacy Filter,all kinds,2558,4229,2775,65.6
+PrivacyBench+ messages,Microsoft Presidio,all kinds,2558,4229,2721,64.3
+PrivacyBench+ documents,bards.ai v3,all kinds,291,7749,6219,80.3
+PrivacyBench+ documents,OpenAI Privacy Filter,all kinds,291,7749,5260,67.9
+PrivacyBench+ documents,Microsoft Presidio,all kinds,291,7749,6476,83.6
+Robust-PII,bards.ai v3,all kinds,5000,13486,11205,83.1
+Robust-PII,OpenAI Privacy Filter,all kinds,5000,13486,9703,71.9
+Robust-PII,Microsoft Presidio,all kinds,5000,13486,6839,50.7
+cv-pii-bench,bards.ai v3,all kinds,40,379,298,78.6
+cv-pii-bench,OpenAI Privacy Filter,all kinds,40,379,229,60.4
+cv-pii-bench,Microsoft Presidio,all kinds,40,379,255,67.3

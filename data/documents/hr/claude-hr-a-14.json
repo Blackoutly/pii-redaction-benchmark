@@ -1,0 +1,101 @@
+{
+ "id": "claude-hr-a-14",
+ "country": "hr",
+ "values": [
+  {
+   "start": 175,
+   "end": 192,
+   "kind": "DATE"
+  },
+  {
+   "start": 241,
+   "end": 259,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 293,
+   "end": 303,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 311,
+   "end": 329,
+   "kind": "NAME"
+  },
+  {
+   "start": 337,
+   "end": 356,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 373,
+   "end": 386,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 494,
+   "end": 503,
+   "kind": "PLATE"
+  },
+  {
+   "start": 518,
+   "end": 535,
+   "kind": "VIN"
+  },
+  {
+   "start": 612,
+   "end": 617,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 691,
+   "end": 701,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 731,
+   "end": 742,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1035,
+   "end": 1052,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1089,
+   "end": 1094,
+   "kind": "DATE"
+  },
+  {
+   "start": 1389,
+   "end": 1396,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1442,
+   "end": 1477,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1524,
+   "end": 1532,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1635,
+   "end": 1657,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1660,
+   "end": 1674,
+   "kind": "NAME"
+  },
+  {
+   "start": 1675,
+   "end": 1709,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

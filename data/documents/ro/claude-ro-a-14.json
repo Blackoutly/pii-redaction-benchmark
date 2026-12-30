@@ -1,0 +1,96 @@
+{
+ "id": "claude-ro-a-14",
+ "country": "ro",
+ "values": [
+  {
+   "start": 114,
+   "end": 125,
+   "kind": "DATE"
+  },
+  {
+   "start": 176,
+   "end": 181,
+   "kind": "DATE"
+  },
+  {
+   "start": 293,
+   "end": 311,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 348,
+   "end": 371,
+   "kind": "DATE"
+  },
+  {
+   "start": 518,
+   "end": 527,
+   "kind": "PLATE"
+  },
+  {
+   "start": 544,
+   "end": 561,
+   "kind": "VIN"
+  },
+  {
+   "start": 608,
+   "end": 620,
+   "kind": "NAME"
+  },
+  {
+   "start": 632,
+   "end": 648,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 665,
+   "end": 688,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 702,
+   "end": 709,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 781,
+   "end": 832,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 847,
+   "end": 859,
+   "kind": "NAME"
+  },
+  {
+   "start": 865,
+   "end": 916,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1124,
+   "end": 1142,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1351,
+   "end": 1362,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1367,
+   "end": 1404,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1658,
+   "end": 1669,
+   "kind": "NAME"
+  },
+  {
+   "start": 1670,
+   "end": 1688,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

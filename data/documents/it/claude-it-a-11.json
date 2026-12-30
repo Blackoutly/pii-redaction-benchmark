@@ -1,0 +1,136 @@
+{
+ "id": "claude-it-a-11",
+ "country": "it",
+ "values": [
+  {
+   "start": 0,
+   "end": 33,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 95,
+   "end": 109,
+   "kind": "NAME"
+  },
+  {
+   "start": 111,
+   "end": 128,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 141,
+   "end": 158,
+   "kind": "DATE"
+  },
+  {
+   "start": 245,
+   "end": 261,
+   "kind": "PHONE"
+  },
+  {
+   "start": 277,
+   "end": 295,
+   "kind": "NAME"
+  },
+  {
+   "start": 301,
+   "end": 311,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 319,
+   "end": 352,
+   "kind": "IBAN"
+  },
+  {
+   "start": 360,
+   "end": 379,
+   "kind": "CARD"
+  },
+  {
+   "start": 393,
+   "end": 407,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 463,
+   "end": 473,
+   "kind": "SECRET"
+  },
+  {
+   "start": 507,
+   "end": 509,
+   "kind": "SECRET"
+  },
+  {
+   "start": 616,
+   "end": 629,
+   "kind": "NAME"
+  },
+  {
+   "start": 631,
+   "end": 664,
+   "kind": "IBAN"
+  },
+  {
+   "start": 667,
+   "end": 677,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 717,
+   "end": 740,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 743,
+   "end": 753,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 782,
+   "end": 796,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 810,
+   "end": 825,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 875,
+   "end": 882,
+   "kind": "SECRET"
+  },
+  {
+   "start": 998,
+   "end": 1017,
+   "kind": "CARD"
+  },
+  {
+   "start": 1481,
+   "end": 1486,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1495,
+   "end": 1507,
+   "kind": "DATE"
+  },
+  {
+   "start": 1571,
+   "end": 1585,
+   "kind": "DATE"
+  },
+  {
+   "start": 1618,
+   "end": 1639,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1641,
+   "end": 1655,
+   "kind": "NAME"
+  }
+ ]
+}

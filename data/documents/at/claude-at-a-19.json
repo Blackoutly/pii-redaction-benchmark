@@ -1,0 +1,136 @@
+{
+ "id": "claude-at-a-19",
+ "country": "at",
+ "values": [
+  {
+   "start": 95,
+   "end": 102,
+   "kind": "DATE"
+  },
+  {
+   "start": 127,
+   "end": 146,
+   "kind": "NAME"
+  },
+  {
+   "start": 161,
+   "end": 171,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 189,
+   "end": 200,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 248,
+   "end": 258,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 294,
+   "end": 310,
+   "kind": "NAME"
+  },
+  {
+   "start": 312,
+   "end": 328,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 338,
+   "end": 354,
+   "kind": "PHONE"
+  },
+  {
+   "start": 391,
+   "end": 402,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 416,
+   "end": 426,
+   "kind": "DATE"
+  },
+  {
+   "start": 526,
+   "end": 561,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 568,
+   "end": 573,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 647,
+   "end": 659,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 670,
+   "end": 698,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 700,
+   "end": 710,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 742,
+   "end": 753,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 792,
+   "end": 798,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1132,
+   "end": 1144,
+   "kind": "NAME"
+  },
+  {
+   "start": 1146,
+   "end": 1180,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1254,
+   "end": 1261,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1285,
+   "end": 1292,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1321,
+   "end": 1340,
+   "kind": "CARD"
+  },
+  {
+   "start": 1448,
+   "end": 1459,
+   "kind": "DATE"
+  },
+  {
+   "start": 1533,
+   "end": 1543,
+   "kind": "DATE"
+  },
+  {
+   "start": 1544,
+   "end": 1576,
+   "kind": "NAME"
+  },
+  {
+   "start": 1578,
+   "end": 1589,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

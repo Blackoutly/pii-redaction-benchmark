@@ -1,0 +1,141 @@
+{
+ "id": "claude-br-a-20",
+ "country": "br",
+ "values": [
+  {
+   "start": 0,
+   "end": 18,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 26,
+   "end": 44,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 49,
+   "end": 60,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 112,
+   "end": 120,
+   "kind": "DATE"
+  },
+  {
+   "start": 143,
+   "end": 167,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 172,
+   "end": 183,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 186,
+   "end": 206,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 208,
+   "end": 223,
+   "kind": "NAME"
+  },
+  {
+   "start": 235,
+   "end": 242,
+   "kind": "NAME"
+  },
+  {
+   "start": 253,
+   "end": 261,
+   "kind": "PLATE"
+  },
+  {
+   "start": 270,
+   "end": 287,
+   "kind": "VIN"
+  },
+  {
+   "start": 298,
+   "end": 321,
+   "kind": "NAME"
+  },
+  {
+   "start": 403,
+   "end": 410,
+   "kind": "PLATE"
+  },
+  {
+   "start": 419,
+   "end": 436,
+   "kind": "VIN"
+  },
+  {
+   "start": 561,
+   "end": 579,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 915,
+   "end": 919,
+   "kind": "NAME"
+  },
+  {
+   "start": 928,
+   "end": 946,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 1022,
+   "end": 1027,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1079,
+   "end": 1086,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1089,
+   "end": 1098,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1135,
+   "end": 1154,
+   "kind": "CARD"
+  },
+  {
+   "start": 1206,
+   "end": 1215,
+   "kind": "CARD"
+  },
+  {
+   "start": 1238,
+   "end": 1246,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1501,
+   "end": 1510,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1511,
+   "end": 1516,
+   "kind": "NAME"
+  },
+  {
+   "start": 1655,
+   "end": 1663,
+   "kind": "DATE"
+  },
+  {
+   "start": 1664,
+   "end": 1673,
+   "kind": "NAME"
+  }
+ ]
+}

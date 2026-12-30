@@ -1,0 +1,116 @@
+{
+ "id": "claude-ee-a-18",
+ "country": "ee",
+ "values": [
+  {
+   "start": 29,
+   "end": 50,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 61,
+   "end": 79,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 91,
+   "end": 105,
+   "kind": "DATE"
+  },
+  {
+   "start": 115,
+   "end": 127,
+   "kind": "NAME"
+  },
+  {
+   "start": 129,
+   "end": 146,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 156,
+   "end": 184,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 378,
+   "end": 388,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 396,
+   "end": 406,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 415,
+   "end": 424,
+   "kind": "SECRET"
+  },
+  {
+   "start": 541,
+   "end": 548,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 584,
+   "end": 594,
+   "kind": "SECRET"
+  },
+  {
+   "start": 614,
+   "end": 624,
+   "kind": "DATE"
+  },
+  {
+   "start": 702,
+   "end": 719,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 733,
+   "end": 747,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 756,
+   "end": 769,
+   "kind": "SECRET"
+  },
+  {
+   "start": 788,
+   "end": 797,
+   "kind": "DATE"
+  },
+  {
+   "start": 991,
+   "end": 1007,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1027,
+   "end": 1042,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1327,
+   "end": 1337,
+   "kind": "DATE"
+  },
+  {
+   "start": 1399,
+   "end": 1412,
+   "kind": "NAME"
+  },
+  {
+   "start": 1414,
+   "end": 1421,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1423,
+   "end": 1455,
+   "kind": "EMAIL"
+  }
+ ]
+}

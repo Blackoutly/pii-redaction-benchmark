@@ -1,0 +1,156 @@
+{
+ "id": "claude-de-a-18",
+ "country": "de",
+ "values": [
+  {
+   "start": 64,
+   "end": 93,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 117,
+   "end": 124,
+   "kind": "DATE"
+  },
+  {
+   "start": 141,
+   "end": 157,
+   "kind": "NAME"
+  },
+  {
+   "start": 159,
+   "end": 173,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 175,
+   "end": 205,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 240,
+   "end": 254,
+   "kind": "NAME"
+  },
+  {
+   "start": 256,
+   "end": 267,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 275,
+   "end": 285,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 301,
+   "end": 317,
+   "kind": "SECRET"
+  },
+  {
+   "start": 391,
+   "end": 401,
+   "kind": "DATE"
+  },
+  {
+   "start": 406,
+   "end": 421,
+   "kind": "NAME"
+  },
+  {
+   "start": 423,
+   "end": 436,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 444,
+   "end": 453,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 469,
+   "end": 487,
+   "kind": "SECRET"
+  },
+  {
+   "start": 533,
+   "end": 543,
+   "kind": "DATE"
+  },
+  {
+   "start": 577,
+   "end": 591,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 607,
+   "end": 619,
+   "kind": "SECRET"
+  },
+  {
+   "start": 660,
+   "end": 670,
+   "kind": "DATE"
+  },
+  {
+   "start": 693,
+   "end": 703,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 726,
+   "end": 736,
+   "kind": "DATE"
+  },
+  {
+   "start": 774,
+   "end": 789,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 800,
+   "end": 813,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 819,
+   "end": 836,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 859,
+   "end": 870,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1031,
+   "end": 1053,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1054,
+   "end": 1070,
+   "kind": "NAME"
+  },
+  {
+   "start": 1072,
+   "end": 1111,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1148,
+   "end": 1155,
+   "kind": "NAME"
+  },
+  {
+   "start": 1485,
+   "end": 1498,
+   "kind": "DATE"
+  },
+  {
+   "start": 1499,
+   "end": 1511,
+   "kind": "NAME"
+  }
+ ]
+}

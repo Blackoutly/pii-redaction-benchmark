@@ -1,0 +1,39 @@
+VERZEICHNIS ÜBER PASSWORTÄNDERUNGEN UND ZUGRIFFSRECHTE
+Betrieb: Stadtgärtnerei Rosenhag gGmbH
+Blatt 8, Kalenderwoche 24/2026
+Verantwortlich: Jannis Papadakis, IT-Koordinator, it@rosenhag-gaertnerei.example
+
+I. Neue und geänderte Konten
+
+1. Heike Zumbusch, Ausbilderin
+Konto: zumbusch.h
+Startpasswort: Lavendel=Juni/08
+Recht: Beurteilungen der Auszubildenden, lesen und schreiben
+Geändert am 08.06.2026
+
+2. Tesfaye Berhanu, Gärtnerhelfer
+Konto: berhanu.t
+Startpasswort: gurke-turm-41-blau
+Recht: Stundenzettel, nur eigene
+Geändert am 09.06.2026
+
+3. Kassensystem Hofladen
+Konto: hofladen_kasse
+Startpasswort: 5R!tomate!77
+Recht: Verkauf, kein Storno
+Geändert am 11.06.2026
+
+II. Gesperrte Konten
+praktikum3, Praktikum beendet am 05.06.2026
+
+III. Geräte
+Tablet Ausbildung: IMEI 357081649238507
+Kasse: IP 192.168.93.20, MAC DC:A6:32:0F:B8:54
+
+IV. Vorkommnisse
+Die Ausbilderin konnte bisher auch die Krankmeldungen aller Beschäftigten öffnen. Das war ein Fehler bei der Einrichtung und fiel ihr selbst auf. Das Recht wurde entzogen, die Datenschutzbeauftragte Silke Morgenroth (datenschutz@rosenhag-gaertnerei.example) hat den Vorgang geprüft.
+Für Herrn Berhanu wurde die Oberfläche auf Englisch umgestellt, bis es eine Fassung auf Tigrinya gibt. Er meldet sich über einen Aufkleber mit Bildzeichen an, nicht mit einem Zettel am Bildschirm.
+Der Kassenzugang wurde geändert, weil eine frühere Aushilfe das Passwort kannte. Ein Fehlbetrag war nicht festzustellen.
+
+Vernichtung dieses Blattes: Dezember 2026
+J. Papadakis

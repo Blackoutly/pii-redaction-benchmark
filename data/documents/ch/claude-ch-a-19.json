@@ -1,0 +1,141 @@
+{
+ "id": "claude-ch-a-19",
+ "country": "ch",
+ "values": [
+  {
+   "start": 34,
+   "end": 66,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 82,
+   "end": 95,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 111,
+   "end": 123,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 131,
+   "end": 141,
+   "kind": "DATE"
+  },
+  {
+   "start": 168,
+   "end": 184,
+   "kind": "NAME"
+  },
+  {
+   "start": 197,
+   "end": 213,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 220,
+   "end": 228,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 236,
+   "end": 248,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 263,
+   "end": 269,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 282,
+   "end": 290,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 308,
+   "end": 318,
+   "kind": "DATE"
+  },
+  {
+   "start": 418,
+   "end": 452,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 459,
+   "end": 464,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 505,
+   "end": 520,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 533,
+   "end": 553,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 557,
+   "end": 567,
+   "kind": "DATE"
+  },
+  {
+   "start": 594,
+   "end": 604,
+   "kind": "DATE"
+  },
+  {
+   "start": 676,
+   "end": 687,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 697,
+   "end": 706,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 720,
+   "end": 739,
+   "kind": "CARD"
+  },
+  {
+   "start": 755,
+   "end": 764,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 919,
+   "end": 945,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1310,
+   "end": 1314,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1419,
+   "end": 1432,
+   "kind": "DATE"
+  },
+  {
+   "start": 1519,
+   "end": 1528,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1650,
+   "end": 1661,
+   "kind": "NAME"
+  },
+  {
+   "start": 1663,
+   "end": 1680,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "id": "claude-pt-a-18",
+ "country": "pt",
+ "values": [
+  {
+   "start": 37,
+   "end": 62,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 116,
+   "end": 126,
+   "kind": "DATE"
+  },
+  {
+   "start": 145,
+   "end": 163,
+   "kind": "NAME"
+  },
+  {
+   "start": 172,
+   "end": 196,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 217,
+   "end": 253,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 272,
+   "end": 281,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 308,
+   "end": 325,
+   "kind": "SECRET"
+  },
+  {
+   "start": 391,
+   "end": 402,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 408,
+   "end": 425,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 449,
+   "end": 459,
+   "kind": "SECRET"
+  },
+  {
+   "start": 483,
+   "end": 493,
+   "kind": "DATE"
+  },
+  {
+   "start": 561,
+   "end": 570,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 617,
+   "end": 628,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 770,
+   "end": 785,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 791,
+   "end": 795,
+   "kind": "SECRET"
+  },
+  {
+   "start": 935,
+   "end": 952,
+   "kind": "NAME"
+  },
+  {
+   "start": 1012,
+   "end": 1021,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 1090,
+   "end": 1100,
+   "kind": "DATE"
+  },
+  {
+   "start": 1120,
+   "end": 1130,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 1405,
+   "end": 1419,
+   "kind": "NAME"
+  },
+  {
+   "start": 1421,
+   "end": 1443,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1445,
+   "end": 1480,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1495,
+   "end": 1506,
+   "kind": "NAME"
+  }
+ ]
+}

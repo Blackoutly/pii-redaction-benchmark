@@ -1,0 +1,37 @@
+Roslagsbanken AB
+BEGÄRAN OM ÄNDRADE KORTGRÄNSER
+Ärende 2026-KG-70 418
+
+KORTINNEHAVARE
+Namn: Abdirahman Warsame
+Kundnummer: 7291-0836
+Mobil: 0762940571
+Lönekonto: SE19 5630 7415 9362 0881 4936
+Bankkort: 4938 1726 0549 3820
+Kreditkort: 5412 60** **** 7715
+Yrke: systemutvecklare
+
+ÄNDRING
+Gräns | Nu | Önskas
+Köp per dygn, bankkort | 20 000 kr | 75 000 kr
+Uttag per vecka, bankkort | 10 000 kr | oförändrat
+Kreditutrymme, kreditkort | 30 000 kr | 50 000 kr
+Köp utanför Europa | spärrat | öppet
+Tid: 2026-12-01 till 2027-01-15
+
+SKÄL
+Kunden ska gifta sig i Nairobi och betala lokal, mat och musik på plats. Flera av leverantörerna tar bara kort och vill ha hela summan samma dag. Han har tidigare råkat ut för att kortet spärrades utomlands en lördag och vill undvika att det händer igen.
+
+KONTROLL
+Inloggning: 2026-11-17 kl. 12.06
+IP-adress: 94.234.58.171
+Enhet: se-mob-90f3ac17d2
+Svarskod från dosan: 4150 8826
+Kod per sms: 936 217
+Kontrollfråga, första arbetsplats: Rimbo korvkiosk
+
+BESLUT
+Bankkortets gräns höjs under hela perioden och återgår sedan av sig själv. Kreditutrymmet höjs till 40 000 kr, eftersom kunden har ett bostadslån som ska omförhandlas i januari. Köp utanför Europa öppnas från avresedagen den 4 december.
+Kunden har fått rådet att ta med ett reservkort från en annan bank och att spara numret till spärrtjänsten, +46 8 520 417 90, på papper.
+
+Handlagt av Josefin Alm, kundrådgivare

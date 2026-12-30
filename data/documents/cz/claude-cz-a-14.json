@@ -1,0 +1,116 @@
+{
+ "id": "claude-cz-a-14",
+ "country": "cz",
+ "values": [
+  {
+   "start": 142,
+   "end": 157,
+   "kind": "DATE"
+  },
+  {
+   "start": 193,
+   "end": 212,
+   "kind": "NAME"
+  },
+  {
+   "start": 225,
+   "end": 239,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 260,
+   "end": 270,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 304,
+   "end": 318,
+   "kind": "DATE"
+  },
+  {
+   "start": 364,
+   "end": 372,
+   "kind": "PLATE"
+  },
+  {
+   "start": 378,
+   "end": 395,
+   "kind": "VIN"
+  },
+  {
+   "start": 553,
+   "end": 573,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 586,
+   "end": 595,
+   "kind": "DATE"
+  },
+  {
+   "start": 629,
+   "end": 637,
+   "kind": "NAME"
+  },
+  {
+   "start": 819,
+   "end": 857,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 877,
+   "end": 916,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 952,
+   "end": 962,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 977,
+   "end": 985,
+   "kind": "NAME"
+  },
+  {
+   "start": 991,
+   "end": 997,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1003,
+   "end": 1013,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1111,
+   "end": 1122,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1212,
+   "end": 1228,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1231,
+   "end": 1256,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1430,
+   "end": 1442,
+   "kind": "DATE"
+  },
+  {
+   "start": 1544,
+   "end": 1567,
+   "kind": "NAME"
+  },
+  {
+   "start": 1568,
+   "end": 1577,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

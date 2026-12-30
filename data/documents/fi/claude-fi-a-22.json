@@ -1,0 +1,106 @@
+{
+ "id": "claude-fi-a-22",
+ "country": "fi",
+ "values": [
+  {
+   "start": 81,
+   "end": 95,
+   "kind": "NAME"
+  },
+  {
+   "start": 97,
+   "end": 128,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 136,
+   "end": 161,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 172,
+   "end": 181,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 300,
+   "end": 313,
+   "kind": "DATE"
+  },
+  {
+   "start": 315,
+   "end": 339,
+   "kind": "DATE"
+  },
+  {
+   "start": 514,
+   "end": 522,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 531,
+   "end": 543,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 565,
+   "end": 576,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 591,
+   "end": 603,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 619,
+   "end": 638,
+   "kind": "CARD"
+  },
+  {
+   "start": 700,
+   "end": 712,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 728,
+   "end": 743,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 851,
+   "end": 857,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 861,
+   "end": 878,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1034,
+   "end": 1066,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1137,
+   "end": 1156,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1157,
+   "end": 1176,
+   "kind": "NAME"
+  },
+  {
+   "start": 1723,
+   "end": 1731,
+   "kind": "DATE"
+  },
+  {
+   "start": 1732,
+   "end": 1746,
+   "kind": "NAME"
+  }
+ ]
+}

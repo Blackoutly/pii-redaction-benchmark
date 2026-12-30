@@ -1,0 +1,19 @@
+Valstybinei duomenų apsaugos inspekcijai
+
+SKUNDAS DĖL ASMENS DUOMENŲ SAUGUMO PAŽEIDIMO
+
+2026 m. spalio 29 d.
+
+Esu Benas Lapėnas, el. paštas skundo klausimais benas.lapenas@tyluspastas.example. Skundžiu UAB „Investa Klubas“, kuri valdo taupymo ir investavimo programėlę, veiksmus.
+Spalio 11 d. pažįstamas, dirbantis programuotoju, man atsiuntė nuorodą į viešai pasiekiamą failą su daugiau kaip dviem tūkstančiais eilučių. Vienoje jų radau save: kliento numerį IK-558207, prisijungimo vardą lapenas_b, investavimo sąskaitą P2P-0471962, kortelės numerį 5391 6470 2851 9373 ir IP adresą 90.131.62.207, iš kurio jungiausi rugsėjo 30 d. vakare. Šalia buvo įrašytas mano telefono identifikatorius c71b-08ea-5f42-93d6.
+Labiausiai mane sukrėtė skiltis „pastabos“. Joje parašyta „gėjus, aukoja Žaliųjų aljanso partijai“. Apie tai bendrovei niekada nepranešiau. Manau, kad darbuotojai tokias išvadas darė iš mano mokėjimų paskirčių. Prie kitų asmenų mačiau žymas „profsąjungos narys“ ir „karaimė“.
+Bendrovei parašiau tą pačią dieną. Duomenų apsaugos pareigūnė Greta Jankevič tik spalio 20 d. atsakė, kad failas pašalintas, o „rizika klientams maža“. Į klausimą, kam reikėjo pastabų apie pažiūras, ji neatsakė. Apie nutekėjimą kitiems klientams, kiek žinau, nepranešta iki šiol.
+
+Prašau:
+1) ištirti, ar pažeisti Reglamento (ES) 2016/679 9, 32 ir 34 straipsniai;
+2) įpareigoti bendrovę ištrinti minėtas pastabas ir pranešti visiems asmenims;
+3) apie sprendimą informuoti mane elektroniniu paštu.
+
+Pridedu ekrano nuotraukas, kuriose kitų žmonių duomenys uždengti, ir susirašinėjimą su bendrove.
+
+B. Lapėnas

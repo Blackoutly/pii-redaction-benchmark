@@ -1,0 +1,46 @@
+dataset,program,texts,suggestions_on_nothing_marked,per_100_texts
+CLARIN-LT,Blackoutly with AI,109,218,200
+CLARIN-LT,Blackoutly without AI,109,181,166
+DialogPII,Blackoutly with AI,1168,3558,305
+DialogPII,Blackoutly without AI,1168,1172,100
+Universal NER,Blackoutly with AI,527,1505,286
+Universal NER,Blackoutly without AI,527,1214,230
+VESTIGE,Blackoutly with AI,508,5871,1156
+VESTIGE,Blackoutly without AI,508,1005,198
+DocPII,Blackoutly with AI,1101,1377,125
+DocPII,Blackoutly without AI,1101,1176,107
+PrivacyBench+ messages,Blackoutly with AI,2558,267,10
+PrivacyBench+ documents,Blackoutly with AI,291,2613,898
+PrivacyBench+ messages,Blackoutly without AI,2558,127,5
+PrivacyBench+ documents,Blackoutly without AI,291,2043,702
+Robust-PII,Blackoutly with AI,5000,5671,113
+Robust-PII,Blackoutly without AI,5000,3979,80
+cv-pii-bench,Blackoutly with AI,40,302,755
+cv-pii-bench,Blackoutly without AI,40,142,355
+CLARIN-LT,bards.ai v3,109,205,188
+CLARIN-LT,OpenAI Privacy Filter,109,10,9
+CLARIN-LT,Microsoft Presidio,109,505,463
+DialogPII,bards.ai v3,1168,871,75
+DialogPII,OpenAI Privacy Filter,1168,877,75
+DialogPII,Microsoft Presidio,1168,15589,1335
+Universal NER,bards.ai v3,527,554,105
+Universal NER,OpenAI Privacy Filter,527,42,8
+Universal NER,Microsoft Presidio,527,973,185
+VESTIGE,bards.ai v3,508,29,6
+VESTIGE,OpenAI Privacy Filter,508,105,21
+VESTIGE,Microsoft Presidio,508,2405,473
+DocPII,bards.ai v3,1101,557,51
+DocPII,OpenAI Privacy Filter,1101,752,68
+DocPII,Microsoft Presidio,1101,3084,280
+PrivacyBench+ messages,bards.ai v3,2558,219,9
+PrivacyBench+ messages,OpenAI Privacy Filter,2558,112,4
+PrivacyBench+ messages,Microsoft Presidio,2558,2323,91
+PrivacyBench+ documents,bards.ai v3,291,2233,767
+PrivacyBench+ documents,OpenAI Privacy Filter,291,439,151
+PrivacyBench+ documents,Microsoft Presidio,291,6177,2123
+Robust-PII,bards.ai v3,5000,3632,73
+Robust-PII,OpenAI Privacy Filter,5000,663,13
+Robust-PII,Microsoft Presidio,5000,18183,364
+cv-pii-bench,bards.ai v3,40,284,710
+cv-pii-bench,OpenAI Privacy Filter,40,99,248
+cv-pii-bench,Microsoft Presidio,40,678,1695

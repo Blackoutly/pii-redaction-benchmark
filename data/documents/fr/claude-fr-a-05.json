@@ -1,0 +1,101 @@
+{
+ "id": "claude-fr-a-05",
+ "country": "fr",
+ "values": [
+  {
+   "start": 52,
+   "end": 80,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 88,
+   "end": 99,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 105,
+   "end": 121,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 141,
+   "end": 174,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 199,
+   "end": 216,
+   "kind": "NAME"
+  },
+  {
+   "start": 218,
+   "end": 239,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 271,
+   "end": 287,
+   "kind": "NAME"
+  },
+  {
+   "start": 289,
+   "end": 305,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 352,
+   "end": 363,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 369,
+   "end": 385,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 820,
+   "end": 853,
+   "kind": "IBAN"
+  },
+  {
+   "start": 934,
+   "end": 941,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1027,
+   "end": 1045,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1144,
+   "end": 1160,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1253,
+   "end": 1289,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1488,
+   "end": 1499,
+   "kind": "DATE"
+  },
+  {
+   "start": 1730,
+   "end": 1745,
+   "kind": "DATE"
+  },
+  {
+   "start": 1748,
+   "end": 1760,
+   "kind": "NAME"
+  },
+  {
+   "start": 1780,
+   "end": 1792,
+   "kind": "NAME"
+  }
+ ]
+}

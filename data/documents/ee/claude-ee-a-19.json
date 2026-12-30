@@ -1,0 +1,176 @@
+{
+ "id": "claude-ee-a-19",
+ "country": "ee",
+ "values": [
+  {
+   "start": 45,
+   "end": 69,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 79,
+   "end": 100,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 162,
+   "end": 172,
+   "kind": "DATE"
+  },
+  {
+   "start": 189,
+   "end": 202,
+   "kind": "NAME"
+  },
+  {
+   "start": 214,
+   "end": 225,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 232,
+   "end": 241,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 260,
+   "end": 269,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 278,
+   "end": 291,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 306,
+   "end": 322,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 331,
+   "end": 337,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 350,
+   "end": 366,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 383,
+   "end": 414,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 428,
+   "end": 433,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 446,
+   "end": 464,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 474,
+   "end": 484,
+   "kind": "DATE"
+  },
+  {
+   "start": 495,
+   "end": 505,
+   "kind": "DATE"
+  },
+  {
+   "start": 534,
+   "end": 537,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 558,
+   "end": 578,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 592,
+   "end": 604,
+   "kind": "NAME"
+  },
+  {
+   "start": 606,
+   "end": 615,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 647,
+   "end": 658,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 678,
+   "end": 689,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 701,
+   "end": 713,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 724,
+   "end": 735,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 743,
+   "end": 755,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 781,
+   "end": 793,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 803,
+   "end": 822,
+   "kind": "CARD"
+  },
+  {
+   "start": 834,
+   "end": 853,
+   "kind": "CARD"
+  },
+  {
+   "start": 887,
+   "end": 899,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 907,
+   "end": 931,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1086,
+   "end": 1095,
+   "kind": "DATE"
+  },
+  {
+   "start": 1178,
+   "end": 1187,
+   "kind": "DATE"
+  },
+  {
+   "start": 1483,
+   "end": 1498,
+   "kind": "NAME"
+  },
+  {
+   "start": 1500,
+   "end": 1520,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

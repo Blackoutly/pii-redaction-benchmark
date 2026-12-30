@@ -1,0 +1,116 @@
+{
+ "id": "claude-ch-a-21",
+ "country": "ch",
+ "values": [
+  {
+   "start": 90,
+   "end": 100,
+   "kind": "DATE"
+  },
+  {
+   "start": 113,
+   "end": 123,
+   "kind": "DATE"
+  },
+  {
+   "start": 145,
+   "end": 162,
+   "kind": "NAME"
+  },
+  {
+   "start": 172,
+   "end": 205,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 215,
+   "end": 228,
+   "kind": "PHONE"
+  },
+  {
+   "start": 237,
+   "end": 268,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 276,
+   "end": 290,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 313,
+   "end": 339,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 369,
+   "end": 373,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 382,
+   "end": 399,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 460,
+   "end": 477,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 507,
+   "end": 524,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 600,
+   "end": 618,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 624,
+   "end": 639,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 656,
+   "end": 665,
+   "kind": "NAME"
+  },
+  {
+   "start": 667,
+   "end": 689,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1015,
+   "end": 1019,
+   "kind": "DATE"
+  },
+  {
+   "start": 1173,
+   "end": 1182,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1399,
+   "end": 1409,
+   "kind": "DATE"
+  },
+  {
+   "start": 1419,
+   "end": 1428,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1430,
+   "end": 1442,
+   "kind": "NAME"
+  },
+  {
+   "start": 1443,
+   "end": 1461,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

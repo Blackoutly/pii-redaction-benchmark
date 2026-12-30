@@ -1,0 +1,151 @@
+{
+ "id": "claude-at-a-23",
+ "country": "at",
+ "values": [
+  {
+   "start": 134,
+   "end": 150,
+   "kind": "NAME"
+  },
+  {
+   "start": 152,
+   "end": 156,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 163,
+   "end": 174,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 188,
+   "end": 224,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 289,
+   "end": 304,
+   "kind": "NAME"
+  },
+  {
+   "start": 311,
+   "end": 322,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 399,
+   "end": 415,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 472,
+   "end": 481,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 525,
+   "end": 532,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 539,
+   "end": 548,
+   "kind": "DATE"
+  },
+  {
+   "start": 646,
+   "end": 653,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 754,
+   "end": 770,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 887,
+   "end": 893,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 937,
+   "end": 946,
+   "kind": "PLATE"
+  },
+  {
+   "start": 966,
+   "end": 983,
+   "kind": "VIN"
+  },
+  {
+   "start": 1070,
+   "end": 1088,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1136,
+   "end": 1145,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1196,
+   "end": 1204,
+   "kind": "PLATE"
+  },
+  {
+   "start": 1224,
+   "end": 1241,
+   "kind": "VIN"
+  },
+  {
+   "start": 1307,
+   "end": 1315,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1367,
+   "end": 1381,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1401,
+   "end": 1407,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1422,
+   "end": 1431,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1488,
+   "end": 1513,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 1519,
+   "end": 1539,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1565,
+   "end": 1571,
+   "kind": "NAME"
+  },
+  {
+   "start": 1572,
+   "end": 1581,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1764,
+   "end": 1780,
+   "kind": "DATE"
+  },
+  {
+   "start": 1784,
+   "end": 1792,
+   "kind": "NAME"
+  }
+ ]
+}

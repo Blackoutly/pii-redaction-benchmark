@@ -1,0 +1,141 @@
+{
+ "id": "claude-gb-a-07",
+ "country": "gb",
+ "values": [
+  {
+   "start": 111,
+   "end": 118,
+   "kind": "NAME"
+  },
+  {
+   "start": 129,
+   "end": 134,
+   "kind": "NAME"
+  },
+  {
+   "start": 150,
+   "end": 162,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 175,
+   "end": 187,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 205,
+   "end": 217,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 245,
+   "end": 258,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 268,
+   "end": 313,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 325,
+   "end": 338,
+   "kind": "PHONE"
+  },
+  {
+   "start": 358,
+   "end": 377,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 396,
+   "end": 411,
+   "kind": "NAME"
+  },
+  {
+   "start": 444,
+   "end": 467,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 474,
+   "end": 479,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 498,
+   "end": 518,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 520,
+   "end": 529,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 541,
+   "end": 550,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 552,
+   "end": 567,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 652,
+   "end": 683,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 697,
+   "end": 710,
+   "kind": "NAME"
+  },
+  {
+   "start": 712,
+   "end": 744,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 763,
+   "end": 779,
+   "kind": "DATE"
+  },
+  {
+   "start": 966,
+   "end": 970,
+   "kind": "DATE"
+  },
+  {
+   "start": 1060,
+   "end": 1064,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1110,
+   "end": 1137,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1168,
+   "end": 1175,
+   "kind": "NAME"
+  },
+  {
+   "start": 1415,
+   "end": 1422,
+   "kind": "DATE"
+  },
+  {
+   "start": 1668,
+   "end": 1675,
+   "kind": "NAME"
+  },
+  {
+   "start": 1708,
+   "end": 1720,
+   "kind": "DATE"
+  }
+ ]
+}

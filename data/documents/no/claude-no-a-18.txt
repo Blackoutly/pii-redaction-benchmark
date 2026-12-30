@@ -1,0 +1,36 @@
+SIKKERHETSTEST AV NETTVERK
+Oppdragsgiver: Hardanger Fruktlager SA
+Utført av: Steinrøys Datasikkerhet AS
+Konsulent: Mats Ulriksen, sikkerhetskonsulent
+E-post: mats@steinroys.example
+Kontakt hos kunden: Randi Opedal, økonomisjef
+E-post: randi.opedal@hardangerfrukt.example
+Tidsrom: 23.–26. februar 2026
+
+AVGRENSNING
+Med: kontornett, lagerstyring, fjerntilgang
+Uten: kjøleanlegget, som ikke kunne stanses
+
+UTSTYR
+Testmaskin: 192.168.112.203, MAC 2C:F0:5D:A8:31:7E
+Lagertjener: 192.168.112.6
+Nettbrett på truck: IMEI 359182064730958
+
+KONTOER DET BLE FUNNET PASSORD TIL
+Brukernavn | Hvem | Passord | Hvordan
+ropedal | R. Opedal | Epleblomst17 | gjettet, forsøk nr. 212
+truck | alle på lageret | truck4470 | skrevet på nettbrettet
+leverandor_kjol | kjøleleverandøren | Frost!2017 | gammel e-post
+sikkerhetskopi | tjeneste | ikke funnet | –
+
+FUNN
+1. Alvorlig: fjerntilgangen krever bare passord. Kombinert med funnet i den øverste linjen kunne hvem som helst ha lest lønnslistene.
+2. Middels: krypteringsnøkkelen til trådløsnettet, plommer-og-moreller-8, er den samme for gjester og ansatte.
+3. Lavt: tre skrivere har åpent oppsett.
+
+OPPSUMMERING
+Lageret er lite, og alle kjenner hverandre. Det merkes også i datasystemene: ingen ville finne på å stenge en kollega ute. Vi foreslår tofaktorinnlogging først, deretter eget nett for gjester. Økonomisjefen byttet passord mens vi satt der. Leverandørens konto er sperret og åpnes bare ved service.
+Ny test avtales til september, etter innhøstingen.
+
+3. mars 2026
+M. Ulriksen

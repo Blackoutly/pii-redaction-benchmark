@@ -1,0 +1,101 @@
+{
+ "id": "claude-si-a-22",
+ "country": "si",
+ "values": [
+  {
+   "start": 77,
+   "end": 94,
+   "kind": "DATE"
+  },
+  {
+   "start": 100,
+   "end": 119,
+   "kind": "NAME"
+  },
+  {
+   "start": 121,
+   "end": 133,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 306,
+   "end": 318,
+   "kind": "DATE"
+  },
+  {
+   "start": 328,
+   "end": 352,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 422,
+   "end": 441,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 481,
+   "end": 489,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 600,
+   "end": 619,
+   "kind": "CARD"
+  },
+  {
+   "start": 660,
+   "end": 670,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 784,
+   "end": 796,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 807,
+   "end": 814,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 932,
+   "end": 939,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 981,
+   "end": 995,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 1012,
+   "end": 1031,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 1180,
+   "end": 1193,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 1207,
+   "end": 1222,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 1461,
+   "end": 1487,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1535,
+   "end": 1551,
+   "kind": "DATE"
+  },
+  {
+   "start": 1552,
+   "end": 1571,
+   "kind": "NAME"
+  }
+ ]
+}

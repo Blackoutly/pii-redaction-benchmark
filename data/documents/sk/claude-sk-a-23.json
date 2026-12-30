@@ -1,0 +1,126 @@
+{
+ "id": "claude-sk-a-23",
+ "country": "sk",
+ "values": [
+  {
+   "start": 55,
+   "end": 100,
+   "kind": "DATE"
+  },
+  {
+   "start": 143,
+   "end": 151,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 152,
+   "end": 176,
+   "kind": "NAME"
+  },
+  {
+   "start": 200,
+   "end": 214,
+   "kind": "NAME"
+  },
+  {
+   "start": 228,
+   "end": 239,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 241,
+   "end": 252,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 256,
+   "end": 278,
+   "kind": "NAME"
+  },
+  {
+   "start": 292,
+   "end": 303,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 317,
+   "end": 347,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 469,
+   "end": 482,
+   "kind": "DATE"
+  },
+  {
+   "start": 689,
+   "end": 707,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 762,
+   "end": 770,
+   "kind": "PLATE"
+  },
+  {
+   "start": 776,
+   "end": 793,
+   "kind": "VIN"
+  },
+  {
+   "start": 828,
+   "end": 840,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 965,
+   "end": 974,
+   "kind": "PLATE"
+  },
+  {
+   "start": 980,
+   "end": 997,
+   "kind": "VIN"
+  },
+  {
+   "start": 1041,
+   "end": 1050,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1095,
+   "end": 1099,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 1112,
+   "end": 1119,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 1179,
+   "end": 1184,
+   "kind": "NAME"
+  },
+  {
+   "start": 1229,
+   "end": 1238,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1363,
+   "end": 1379,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1619,
+   "end": 1630,
+   "kind": "NAME"
+  },
+  {
+   "start": 1632,
+   "end": 1651,
+   "kind": "NAME"
+  }
+ ]
+}

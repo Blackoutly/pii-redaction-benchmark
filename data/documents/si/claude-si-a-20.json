@@ -1,0 +1,141 @@
+{
+ "id": "claude-si-a-20",
+ "country": "si",
+ "values": [
+  {
+   "start": 60,
+   "end": 80,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 99,
+   "end": 109,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 121,
+   "end": 131,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 145,
+   "end": 169,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 188,
+   "end": 198,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 210,
+   "end": 220,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 236,
+   "end": 244,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 245,
+   "end": 258,
+   "kind": "NAME"
+  },
+  {
+   "start": 348,
+   "end": 357,
+   "kind": "PLATE"
+  },
+  {
+   "start": 375,
+   "end": 392,
+   "kind": "VIN"
+  },
+  {
+   "start": 401,
+   "end": 405,
+   "kind": "DATE"
+  },
+  {
+   "start": 504,
+   "end": 513,
+   "kind": "PLATE"
+  },
+  {
+   "start": 531,
+   "end": 548,
+   "kind": "VIN"
+  },
+  {
+   "start": 559,
+   "end": 568,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 606,
+   "end": 616,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 630,
+   "end": 640,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 688,
+   "end": 707,
+   "kind": "CARD"
+  },
+  {
+   "start": 765,
+   "end": 784,
+   "kind": "CARD"
+  },
+  {
+   "start": 826,
+   "end": 839,
+   "kind": "DATE"
+  },
+  {
+   "start": 885,
+   "end": 907,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 1363,
+   "end": 1370,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1416,
+   "end": 1423,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1436,
+   "end": 1446,
+   "kind": "DATE"
+  },
+  {
+   "start": 1658,
+   "end": 1671,
+   "kind": "DATE"
+  },
+  {
+   "start": 1673,
+   "end": 1682,
+   "kind": "NAME"
+  },
+  {
+   "start": 1683,
+   "end": 1696,
+   "kind": "NAME"
+  },
+  {
+   "start": 1698,
+   "end": 1713,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

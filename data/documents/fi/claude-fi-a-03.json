@@ -1,0 +1,126 @@
+{
+ "id": "claude-fi-a-03",
+ "country": "fi",
+ "values": [
+  {
+   "start": 114,
+   "end": 121,
+   "kind": "PLATE"
+  },
+  {
+   "start": 138,
+   "end": 155,
+   "kind": "VIN"
+  },
+  {
+   "start": 250,
+   "end": 259,
+   "kind": "DATE"
+  },
+  {
+   "start": 314,
+   "end": 322,
+   "kind": "DATE"
+  },
+  {
+   "start": 369,
+   "end": 379,
+   "kind": "NAME"
+  },
+  {
+   "start": 390,
+   "end": 400,
+   "kind": "NAME"
+  },
+  {
+   "start": 416,
+   "end": 427,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 441,
+   "end": 451,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 470,
+   "end": 482,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 498,
+   "end": 507,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 520,
+   "end": 549,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 559,
+   "end": 571,
+   "kind": "PHONE"
+  },
+  {
+   "start": 621,
+   "end": 634,
+   "kind": "NAME"
+  },
+  {
+   "start": 653,
+   "end": 686,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 709,
+   "end": 718,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 734,
+   "end": 743,
+   "kind": "DATE"
+  },
+  {
+   "start": 757,
+   "end": 764,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1169,
+   "end": 1178,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1289,
+   "end": 1298,
+   "kind": "DATE"
+  },
+  {
+   "start": 1345,
+   "end": 1353,
+   "kind": "DATE"
+  },
+  {
+   "start": 1354,
+   "end": 1369,
+   "kind": "NAME"
+  },
+  {
+   "start": 1436,
+   "end": 1445,
+   "kind": "DATE"
+  },
+  {
+   "start": 1447,
+   "end": 1461,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1462,
+   "end": 1477,
+   "kind": "NAME"
+  }
+ ]
+}

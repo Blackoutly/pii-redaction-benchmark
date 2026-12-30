@@ -1,0 +1,141 @@
+{
+ "id": "claude-es-a-03",
+ "country": "es",
+ "values": [
+  {
+   "start": 140,
+   "end": 149,
+   "kind": "NAME"
+  },
+  {
+   "start": 168,
+   "end": 174,
+   "kind": "NAME"
+  },
+  {
+   "start": 183,
+   "end": 190,
+   "kind": "NAME"
+  },
+  {
+   "start": 212,
+   "end": 222,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 228,
+   "end": 237,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 265,
+   "end": 274,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 296,
+   "end": 307,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 319,
+   "end": 360,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 380,
+   "end": 390,
+   "kind": "DATE"
+  },
+  {
+   "start": 401,
+   "end": 413,
+   "kind": "PHONE"
+  },
+  {
+   "start": 447,
+   "end": 455,
+   "kind": "PLATE"
+  },
+  {
+   "start": 466,
+   "end": 483,
+   "kind": "VIN"
+  },
+  {
+   "start": 567,
+   "end": 575,
+   "kind": "PLATE"
+  },
+  {
+   "start": 586,
+   "end": 603,
+   "kind": "VIN"
+  },
+  {
+   "start": 656,
+   "end": 672,
+   "kind": "NAME"
+  },
+  {
+   "start": 721,
+   "end": 762,
+   "kind": "DATE"
+  },
+  {
+   "start": 769,
+   "end": 776,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 790,
+   "end": 797,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 905,
+   "end": 911,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1133,
+   "end": 1157,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1163,
+   "end": 1175,
+   "kind": "NAME"
+  },
+  {
+   "start": 1188,
+   "end": 1197,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1222,
+   "end": 1231,
+   "kind": "DATE"
+  },
+  {
+   "start": 1424,
+   "end": 1446,
+   "kind": "DATE"
+  },
+  {
+   "start": 1454,
+   "end": 1471,
+   "kind": "NAME"
+  },
+  {
+   "start": 1494,
+   "end": 1504,
+   "kind": "NAME"
+  },
+  {
+   "start": 1506,
+   "end": 1529,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+REGISTER WACHTWOORDEN EN TOEGANGSRECHTEN
+Organisatie: Notenimport Van der Zwaag B.V.
+Blad: 44
+Periode: week 27, 29 juni – 3 juli 2026
+Beheerder: Mohamed Aksoy, applicatiebeheerder
+E-mail: m.aksoy@vdzwaagnoten.example
+
+WIJZIGINGEN
+Datum | Medewerker | Functie | Gebruikersnaam | Tijdelijk wachtwoord | Recht
+29-06 | Petra Nijland | inkoper | pnijland | Pistache_Pand_19 | bestellingen, schrijven
+30-06 | Luuk Hagen | kwaliteitsmedewerker | lhagen | 8Noten!kraker | laboratoriumuitslagen, lezen
+01-07 | Shanti Ramdin | vakantiekracht administratie | tijdelijk04 | Zomer-Kade-330 | facturen inboeken
+03-07 | koppeling bank | – | api_bank | sk-7TqX-90ab-Rm2 | betaalbestanden
+
+APPARATEN
+Laptop inkoop: 10.12.60.147, MAC 88:AE:DD:14:F3:60
+Tablet laboratorium: IMEI 356280147395063
+Thuiswerkverbinding inkoper: 82.174.93.205
+
+INGETROKKEN
+gdevos: uit dienst op 30-06, postvak blijft tot 1 oktober leesbaar voor de leidinggevende
+
+BIJZONDERHEDEN
+De sleutel van de bankkoppeling is vervangen nadat de oude per ongeluk in een e-mail aan de accountant was geplakt. Er is geen misbruik gezien. Voortaan gaat zo'n sleutel alleen nog in twee delen over en weer, en telefonisch.
+Financieel directeur Harmen van der Zwaag (harmen@vdzwaagnoten.example) vroeg om dezelfde rechten als de inkoper. Dat is geweigerd, omdat hij facturen goedkeurt en niet ook zelf mag bestellen. Hij heeft zich daarbij neergelegd.
+De tijdelijke account vervalt vanzelf op 28 augustus.
+
+M. Aksoy

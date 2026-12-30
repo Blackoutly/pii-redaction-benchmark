@@ -1,0 +1,126 @@
+{
+ "id": "claude-sk-a-05",
+ "country": "sk",
+ "values": [
+  {
+   "start": 89,
+   "end": 110,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 112,
+   "end": 136,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 142,
+   "end": 150,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 159,
+   "end": 171,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 178,
+   "end": 190,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 211,
+   "end": 234,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 240,
+   "end": 261,
+   "kind": "NAME"
+  },
+  {
+   "start": 272,
+   "end": 296,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 298,
+   "end": 327,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 333,
+   "end": 343,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 352,
+   "end": 367,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 378,
+   "end": 388,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 389,
+   "end": 404,
+   "kind": "NAME"
+  },
+  {
+   "start": 709,
+   "end": 716,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 787,
+   "end": 816,
+   "kind": "IBAN"
+  },
+  {
+   "start": 822,
+   "end": 830,
+   "kind": "IBAN"
+  },
+  {
+   "start": 906,
+   "end": 915,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1004,
+   "end": 1022,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1142,
+   "end": 1172,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1195,
+   "end": 1209,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1210,
+   "end": 1230,
+   "kind": "NAME"
+  },
+  {
+   "start": 1386,
+   "end": 1402,
+   "kind": "DATE"
+  },
+  {
+   "start": 1586,
+   "end": 1595,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1607,
+   "end": 1623,
+   "kind": "DATE"
+  }
+ ]
+}

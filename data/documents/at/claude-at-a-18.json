@@ -1,0 +1,136 @@
+{
+ "id": "claude-at-a-18",
+ "country": "at",
+ "values": [
+  {
+   "start": 27,
+   "end": 53,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 94,
+   "end": 104,
+   "kind": "DATE"
+  },
+  {
+   "start": 123,
+   "end": 136,
+   "kind": "NAME"
+  },
+  {
+   "start": 148,
+   "end": 159,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 173,
+   "end": 180,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 189,
+   "end": 223,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 236,
+   "end": 249,
+   "kind": "NAME"
+  },
+  {
+   "start": 263,
+   "end": 270,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 339,
+   "end": 350,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 364,
+   "end": 381,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 568,
+   "end": 575,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 578,
+   "end": 593,
+   "kind": "SECRET"
+  },
+  {
+   "start": 610,
+   "end": 621,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 624,
+   "end": 638,
+   "kind": "SECRET"
+  },
+  {
+   "start": 652,
+   "end": 660,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 663,
+   "end": 674,
+   "kind": "SECRET"
+  },
+  {
+   "start": 695,
+   "end": 699,
+   "kind": "SECRET"
+  },
+  {
+   "start": 719,
+   "end": 734,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 1088,
+   "end": 1092,
+   "kind": "DATE"
+  },
+  {
+   "start": 1152,
+   "end": 1163,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 1268,
+   "end": 1282,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1288,
+   "end": 1306,
+   "kind": "NAME"
+  },
+  {
+   "start": 1380,
+   "end": 1394,
+   "kind": "NAME"
+  },
+  {
+   "start": 1396,
+   "end": 1409,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1411,
+   "end": 1435,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1451,
+   "end": 1461,
+   "kind": "DATE"
+  }
+ ]
+}

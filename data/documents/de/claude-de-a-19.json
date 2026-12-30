@@ -1,0 +1,151 @@
+{
+ "id": "claude-de-a-19",
+ "country": "de",
+ "values": [
+  {
+   "start": 56,
+   "end": 84,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 100,
+   "end": 114,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 136,
+   "end": 147,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 174,
+   "end": 188,
+   "kind": "NAME"
+  },
+  {
+   "start": 203,
+   "end": 213,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 231,
+   "end": 241,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 249,
+   "end": 260,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 268,
+   "end": 274,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 287,
+   "end": 295,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 309,
+   "end": 314,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 334,
+   "end": 344,
+   "kind": "DATE"
+  },
+  {
+   "start": 410,
+   "end": 437,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 457,
+   "end": 463,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 506,
+   "end": 516,
+   "kind": "DATE"
+  },
+  {
+   "start": 533,
+   "end": 545,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 558,
+   "end": 569,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 571,
+   "end": 580,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 598,
+   "end": 619,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 635,
+   "end": 646,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 731,
+   "end": 739,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 766,
+   "end": 773,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 780,
+   "end": 787,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 807,
+   "end": 826,
+   "kind": "CARD"
+  },
+  {
+   "start": 989,
+   "end": 999,
+   "kind": "NAME"
+  },
+  {
+   "start": 1050,
+   "end": 1058,
+   "kind": "NAME"
+  },
+  {
+   "start": 1262,
+   "end": 1272,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1329,
+   "end": 1335,
+   "kind": "DATE"
+  },
+  {
+   "start": 1414,
+   "end": 1424,
+   "kind": "DATE"
+  },
+  {
+   "start": 1425,
+   "end": 1436,
+   "kind": "NAME"
+  }
+ ]
+}

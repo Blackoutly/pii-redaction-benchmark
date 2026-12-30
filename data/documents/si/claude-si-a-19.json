@@ -1,0 +1,126 @@
+{
+ "id": "claude-si-a-19",
+ "country": "si",
+ "values": [
+  {
+   "start": 87,
+   "end": 114,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 170,
+   "end": 184,
+   "kind": "NAME"
+  },
+  {
+   "start": 191,
+   "end": 204,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 223,
+   "end": 230,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 251,
+   "end": 265,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 278,
+   "end": 287,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 296,
+   "end": 329,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 338,
+   "end": 344,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 356,
+   "end": 362,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 386,
+   "end": 397,
+   "kind": "DATE"
+  },
+  {
+   "start": 546,
+   "end": 561,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 569,
+   "end": 574,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 636,
+   "end": 647,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 655,
+   "end": 684,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 686,
+   "end": 709,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 728,
+   "end": 733,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 753,
+   "end": 762,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 792,
+   "end": 802,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 822,
+   "end": 841,
+   "kind": "CARD"
+  },
+  {
+   "start": 862,
+   "end": 885,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1376,
+   "end": 1388,
+   "kind": "DATE"
+  },
+  {
+   "start": 1417,
+   "end": 1438,
+   "kind": "NAME"
+  },
+  {
+   "start": 1440,
+   "end": 1455,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1463,
+   "end": 1474,
+   "kind": "DATE"
+  }
+ ]
+}

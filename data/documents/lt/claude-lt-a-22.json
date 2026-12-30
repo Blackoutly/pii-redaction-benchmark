@@ -1,0 +1,111 @@
+{
+ "id": "claude-lt-a-22",
+ "country": "lt",
+ "values": [
+  {
+   "start": 88,
+   "end": 108,
+   "kind": "DATE"
+  },
+  {
+   "start": 114,
+   "end": 127,
+   "kind": "NAME"
+  },
+  {
+   "start": 158,
+   "end": 191,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 202,
+   "end": 222,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 280,
+   "end": 292,
+   "kind": "DATE"
+  },
+  {
+   "start": 315,
+   "end": 328,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 459,
+   "end": 468,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 489,
+   "end": 498,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 521,
+   "end": 532,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 550,
+   "end": 569,
+   "kind": "CARD"
+  },
+  {
+   "start": 583,
+   "end": 596,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 617,
+   "end": 630,
+   "kind": "DATE"
+  },
+  {
+   "start": 690,
+   "end": 709,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 770,
+   "end": 775,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 784,
+   "end": 808,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 953,
+   "end": 971,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 977,
+   "end": 984,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1022,
+   "end": 1048,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1049,
+   "end": 1063,
+   "kind": "NAME"
+  },
+  {
+   "start": 1068,
+   "end": 1080,
+   "kind": "DATE"
+  },
+  {
+   "start": 1582,
+   "end": 1592,
+   "kind": "NAME"
+  }
+ ]
+}

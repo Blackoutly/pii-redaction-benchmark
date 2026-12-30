@@ -1,0 +1,106 @@
+{
+ "id": "claude-gb-a-22",
+ "country": "gb",
+ "values": [
+  {
+   "start": 80,
+   "end": 93,
+   "kind": "NAME"
+  },
+  {
+   "start": 121,
+   "end": 145,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 284,
+   "end": 294,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 375,
+   "end": 383,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 387,
+   "end": 391,
+   "kind": "DATE"
+  },
+  {
+   "start": 406,
+   "end": 414,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 456,
+   "end": 468,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 527,
+   "end": 565,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 582,
+   "end": 591,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 700,
+   "end": 706,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 781,
+   "end": 793,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 932,
+   "end": 951,
+   "kind": "CARD"
+  },
+  {
+   "start": 979,
+   "end": 986,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1020,
+   "end": 1034,
+   "kind": "NAME"
+  },
+  {
+   "start": 1100,
+   "end": 1108,
+   "kind": "DATE"
+  },
+  {
+   "start": 1143,
+   "end": 1160,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 1352,
+   "end": 1364,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 1545,
+   "end": 1574,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1610,
+   "end": 1623,
+   "kind": "NAME"
+  },
+  {
+   "start": 1624,
+   "end": 1637,
+   "kind": "DATE"
+  }
+ ]
+}

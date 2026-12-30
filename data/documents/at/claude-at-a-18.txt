@@ -1,0 +1,40 @@
+ARBEITSPLATZKARTE
+Betrieb: Brauerei Zirbenschlag GmbH
+Abteilung: Expedit
+Karte: AP-041
+Stand: 24.02.2026
+
+BENUTZERIN
+Name: Sabrina Egger
+Tätigkeit: Disponentin
+Anmeldename: egger.s
+E-Mail: sabrina.egger@zirbenschlag.example
+Vertretung: Dominik Rauch, Anmeldename rauch.d
+
+GERÄT
+Rechnername: EXP-PC-3
+Betriebssystem: Windows 11
+IP-Adresse: 10.32.14.86
+MAC-Adresse: 48-9E-BD-07-C3-5A
+Bildschirme: zwei, 24 Zoll
+Etikettendrucker: über das Netz, Warteschlange EXP-ETI
+Handscanner: Seriennummer HS-7740-C
+
+ZUGÄNGE BEI ÜBERGABE
+Anwendung | Benutzer | Erstpasswort
+Windows | egger.s | Hopfen+Malz_620
+Tourenplanung | zirb_dispo2 | tuerk1s-LKW-88
+Mautportal | ZB-40718 | Pf3rd&Wagen
+Voicemail | – | PIN 4962
+
+DIENSTHANDY
+IMEI: 356082149730523
+Entsperrung nach Verlust: nur durch die Technik
+
+BEMERKUNGEN
+Das Mautportal lässt pro Betrieb nur einen Benutzer zu. Das Passwort muss deshalb mit der Vertretung geteilt werden und liegt in einem verschlossenen Kuvert im Safe der Buchhaltung. Beim Einrichten zeigte sich, dass die Tourenplanung mit der neuen Druckersoftware abstürzt. Bis zum Update im März wird der ältere Treiber verwendet.
+Die Benutzerin hat eine Sehschwäche angegeben und bekommt eine größere Schrift. Der Wunsch nach einem höhenverstellbaren Tisch wurde an den Betriebsleiter Ing. Harald Moosbrugger weitergeleitet.
+Private Speichermedien sind gesperrt.
+
+Eingerichtet von: Tobias Gstrein, EDV-Techniker, edv@zirbenschlag.example
+Übernommen am: 25.02.2026

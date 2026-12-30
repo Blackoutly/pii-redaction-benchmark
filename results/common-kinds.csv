@@ -1,0 +1,56 @@
+dataset,program,values,percent
+Final measurement (ours),Blackoutly with AI,7812,97.99
+Final measurement (ours),Blackoutly without AI,7812,93.73
+Final measurement (ours),bards.ai v3,7812,92.51
+Final measurement (ours),OpenAI Privacy Filter,7812,63.35
+Final measurement (ours),Microsoft Presidio,7812,70.94
+REDACT,Blackoutly with AI,26047,96.28
+REDACT,Blackoutly without AI,26047,94.07
+REDACT,bards.ai v3,26047,92.33
+REDACT,OpenAI Privacy Filter,26047,84.70
+REDACT,Microsoft Presidio,26047,76.19
+CLARIN-LT,Blackoutly with AI,1234,96.35
+CLARIN-LT,Blackoutly without AI,1234,92.30
+CLARIN-LT,bards.ai v3,1234,76.82
+CLARIN-LT,OpenAI Privacy Filter,1234,14.18
+CLARIN-LT,Microsoft Presidio,1234,82.66
+Universal NER,Blackoutly with AI,2719,90.51
+Universal NER,Blackoutly without AI,2719,72.75
+Universal NER,bards.ai v3,2719,71.31
+Universal NER,OpenAI Privacy Filter,2719,24.86
+Universal NER,Microsoft Presidio,2719,93.71
+DialogPII,Blackoutly with AI,14737,86.39
+DialogPII,Blackoutly without AI,14737,74.79
+DialogPII,bards.ai v3,14737,84.93
+DialogPII,OpenAI Privacy Filter,14737,44.46
+DialogPII,Microsoft Presidio,14737,74.44
+VESTIGE,Blackoutly with AI,1808,99.94
+VESTIGE,Blackoutly without AI,1808,99.94
+VESTIGE,bards.ai v3,1808,97.40
+VESTIGE,OpenAI Privacy Filter,1808,90.15
+VESTIGE,Microsoft Presidio,1808,66.32
+DocPII,Blackoutly with AI,3857,95.64
+DocPII,Blackoutly without AI,3857,85.38
+DocPII,bards.ai v3,3857,99.17
+DocPII,OpenAI Privacy Filter,3857,90.67
+DocPII,Microsoft Presidio,3857,73.89
+PrivacyBench+ documents,Blackoutly with AI,5874,95.18
+PrivacyBench+ documents,Blackoutly without AI,5874,91.93
+PrivacyBench+ documents,bards.ai v3,5874,93.58
+PrivacyBench+ documents,OpenAI Privacy Filter,5874,87.04
+PrivacyBench+ documents,Microsoft Presidio,5874,87.64
+PrivacyBench+ messages,Blackoutly with AI,3350,53.88
+PrivacyBench+ messages,Blackoutly without AI,3350,48.60
+PrivacyBench+ messages,bards.ai v3,3350,69.07
+PrivacyBench+ messages,OpenAI Privacy Filter,3350,76.42
+PrivacyBench+ messages,Microsoft Presidio,3350,71.52
+Robust-PII,Blackoutly with AI,6957,85.02
+Robust-PII,Blackoutly without AI,6957,70.10
+Robust-PII,bards.ai v3,6957,89.09
+Robust-PII,OpenAI Privacy Filter,6957,82.51
+Robust-PII,Microsoft Presidio,6957,64.19
+cv-pii-bench,Blackoutly with AI,253,92.49
+cv-pii-bench,Blackoutly without AI,253,80.63
+cv-pii-bench,bards.ai v3,253,93.68
+cv-pii-bench,OpenAI Privacy Filter,253,75.89
+cv-pii-bench,Microsoft Presidio,253,67.98

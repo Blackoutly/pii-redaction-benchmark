@@ -1,0 +1,176 @@
+{
+ "id": "claude-pt-a-23",
+ "country": "pt",
+ "values": [
+  {
+   "start": 30,
+   "end": 54,
+   "kind": "NAME"
+  },
+  {
+   "start": 60,
+   "end": 69,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 76,
+   "end": 87,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 89,
+   "end": 111,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 137,
+   "end": 182,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 417,
+   "end": 421,
+   "kind": "DATE"
+  },
+  {
+   "start": 464,
+   "end": 476,
+   "kind": "DATE"
+  },
+  {
+   "start": 497,
+   "end": 521,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 523,
+   "end": 531,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 575,
+   "end": 593,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 595,
+   "end": 602,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 612,
+   "end": 622,
+   "kind": "NAME"
+  },
+  {
+   "start": 624,
+   "end": 631,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 674,
+   "end": 682,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 747,
+   "end": 762,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 780,
+   "end": 793,
+   "kind": "DATE"
+  },
+  {
+   "start": 807,
+   "end": 814,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 861,
+   "end": 869,
+   "kind": "PLATE"
+  },
+  {
+   "start": 878,
+   "end": 895,
+   "kind": "VIN"
+  },
+  {
+   "start": 921,
+   "end": 928,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 956,
+   "end": 964,
+   "kind": "PLATE"
+  },
+  {
+   "start": 973,
+   "end": 990,
+   "kind": "VIN"
+  },
+  {
+   "start": 1076,
+   "end": 1089,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1095,
+   "end": 1100,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1124,
+   "end": 1137,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1170,
+   "end": 1177,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1249,
+   "end": 1254,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1332,
+   "end": 1337,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1388,
+   "end": 1406,
+   "kind": "DATE"
+  },
+  {
+   "start": 1510,
+   "end": 1514,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1580,
+   "end": 1602,
+   "kind": "DATE"
+  },
+  {
+   "start": 1604,
+   "end": 1613,
+   "kind": "NAME"
+  },
+  {
+   "start": 1629,
+   "end": 1644,
+   "kind": "NAME"
+  },
+  {
+   "start": 1646,
+   "end": 1653,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "id": "claude-se-a-23",
+ "country": "se",
+ "values": [
+  {
+   "start": 83,
+   "end": 103,
+   "kind": "NAME"
+  },
+  {
+   "start": 118,
+   "end": 129,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 141,
+   "end": 166,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 205,
+   "end": 221,
+   "kind": "NAME"
+  },
+  {
+   "start": 282,
+   "end": 294,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 303,
+   "end": 316,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 350,
+   "end": 364,
+   "kind": "NAME"
+  },
+  {
+   "start": 379,
+   "end": 390,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 412,
+   "end": 424,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 433,
+   "end": 446,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 519,
+   "end": 531,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 599,
+   "end": 603,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 618,
+   "end": 632,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 649,
+   "end": 663,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 712,
+   "end": 716,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 820,
+   "end": 827,
+   "kind": "PLATE"
+  },
+  {
+   "start": 842,
+   "end": 859,
+   "kind": "VIN"
+  },
+  {
+   "start": 895,
+   "end": 902,
+   "kind": "PLATE"
+  },
+  {
+   "start": 917,
+   "end": 934,
+   "kind": "VIN"
+  },
+  {
+   "start": 999,
+   "end": 1003,
+   "kind": "DATE"
+  },
+  {
+   "start": 1032,
+   "end": 1050,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1121,
+   "end": 1133,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1168,
+   "end": 1178,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1194,
+   "end": 1206,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1229,
+   "end": 1242,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1302,
+   "end": 1327,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 1328,
+   "end": 1349,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1522,
+   "end": 1529,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1530,
+   "end": 1546,
+   "kind": "NAME"
+  },
+  {
+   "start": 1558,
+   "end": 1575,
+   "kind": "DATE"
+  },
+  {
+   "start": 1576,
+   "end": 1596,
+   "kind": "NAME"
+  }
+ ]
+}

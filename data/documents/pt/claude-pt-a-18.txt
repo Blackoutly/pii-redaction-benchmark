@@ -1,0 +1,47 @@
+FICHA DE POSTO DE TRABALHO
+
+Empresa: Cortiças da Azaruja, S.A.
+Edifício: escritórios
+Sala: 1.07
+Ficha n.º: 58
+Data: 12/01/2026
+
+UTILIZADOR
+Nome: Ema Sofia Pombinho
+Função: técnica de contabilidade
+Correio eletrónico: ema.pombinho@corticasazaruja.example
+Início de sessão: epombinho
+Palavra-passe provisória: Sobreiro-3-anos-9
+
+COMPUTADOR
+Modelo: secretária, compacto
+Etiqueta: CA-PC-044
+IP: 172.16.9.73
+MAC: 0C:9D:92:6E:31:F4
+Palavra-passe do BIOS: rolha*1947
+Sistema atualizado em: 09/01/2026
+
+ACESSOS
+Contabilidade: lançar e consultar, sem apagar, utilizador contab_04
+Portal das Finanças da empresa: subutilizador epombinho/2
+Pasta Recursos Humanos: não
+Pasta Exportação: só leitura
+Trabalho à distância: não pedido
+
+TELEFONE
+Extensão: 219
+Telemóvel de serviço: IMEI 860472918364050
+PIN: 1583
+
+PERIFÉRICOS
+Leitor de cartões: sim
+Impressora: corredor, recolha com cartão
+Monitor: um, de 24 polegadas
+
+OBSERVAÇÕES
+O computador era de Norberto Galhardo, que passou para a fábrica de Ponte de Sor. O perfil dele, ngalhardo, mantém-se ativo no novo local, mas perdeu o acesso aos salários em 08/01/2026.
+A utilizadora tem daltonismo e as cores do mapa de tesouraria foram trocadas por símbolos. Tratou-se de um ajuste simples que ficou para todos.
+Quando se abriu a máquina, o disco tinha já erros. Foi feita cópia antes da entrega. Se voltar a dar avisos, é para trocar e não para reparar.
+
+Preparada por: Simão Barradas, técnico de informática, informatica@corticasazaruja.example
+Recebida por: E. Pombinho

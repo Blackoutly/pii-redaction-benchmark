@@ -1,0 +1,41 @@
+UMOWA O ŚWIADCZENIE USŁUG TELEKOMUNIKACYJNYCH
+Nr UA/2026/07/30482
+
+OPERATOR
+Nazwa: Wiślanka Telekom S.A.
+NIP: 8540361728
+REGON: 241839061
+Rachunek do wpłat: 58 1820 7364 2950 1738 4620 7159
+Infolinia: 22 418 07 63
+
+ABONENT
+Nazwa: Przychodnia Weterynaryjna Pod Kasztanem s.c.
+NIP: 963-517-28-41
+REGON: 369517243
+Nr klienta: 20.748.163
+Siedziba: ul. Kasprowicza 71, 85-073 Bydgoszcz
+Osoba podpisująca: Joanna Tyszkiewicz, lekarz weterynarii
+Faktury na adres: faktury@podkasztanem-wet.example
+Rachunek do polecenia zapłaty: PL05 7130 4826 0629 1837 4051 8264
+
+USŁUGI
+Numer | Plan | Abonament brutto
+52 371 60 94 | Biuro 2 linie | 55,35 zł
++48 690 184 527 | Mobilny bez limitu | 49,20 zł
+510 936 248 | Karta do alarmu | 9,84 zł
+
+WARUNKI
+Data rozpoczęcia: 01.08.2026
+Okres umowy: 24 miesiące
+Okres rozliczeniowy: od 1. do ostatniego dnia miesiąca
+Termin płatności: 14 dni
+Ulga na abonamencie: 396,00 zł, do zwrotu przy wcześniejszym rozwiązaniu, pomniejszona o czas trwania umowy
+Aktywacja: 0 zł
+
+USTALENIA DODATKOWE
+Numer stacjonarny przechodzi od poprzedniego operatora, którego umowa kończy się 31 lipca. Gdyby przeniesienie się opóźniło, operator udostępni numer zastępczy i przekierowanie. Karta do alarmu ma być włączona dzień wcześniej, aby instalator zdążył ją sprawdzić.
+Abonent prosi o wyłączenie połączeń zagranicznych i usług premium. Nie zgadza się na kontakt marketingowy. W nocy z soboty na niedzielę przychodnia pełni dyżur, dlatego prac na łączu nie wolno prowadzić w tym czasie bez uprzedzenia.
+
+Bydgoszcz, 13.07.2026
+Za abonenta: J. Tyszkiewicz
+Za operatora: Dawid Cegielski, doradca klienta biznesowego

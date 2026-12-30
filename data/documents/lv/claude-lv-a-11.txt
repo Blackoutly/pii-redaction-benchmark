@@ -1,0 +1,40 @@
+AS „Daugavas Kredītbanka"
+Krāpšanas novēršanas daļa
+ZVANA IERAKSTS
+
+Lietas numurs: KN-26-3308
+Zvana sākums: 22.10.2026., plkst. 19.47
+Ilgums: 14 minūtes
+Zvanīja: klients
+
+KLIENTS
+Vārds, uzvārds: Nauris Ezeriņš
+Klienta numurs: DK 3061 7748
+Tālrunis, no kura zvana: +371 25 990 316
+Nodarbošanās: sporta skolotājs
+Identitāte pārbaudīta: jā
+Atbilde uz drošības jautājumu: vecmāmiņas suns Duksis
+
+KONTS UN KARTE
+Konts: LV25 DZKB 3081 7264 9501 3
+Karte: 4751 2830 6917 4527
+Atlikums pirms notikuma: 1 916,08 EUR
+
+APSTRĪDĒTIE MAKSĀJUMI
+19.21 – 480,00 EUR – elektronikas veikals ārvalstīs – izpildīts
+19.24 – 495,00 EUR – tas pats veikals – apturēts
+19.31 – 900,00 EUR – naudas pārvedums – noraidīts
+
+TEHNISKIE DATI
+IP adrese: 185.23.114.60
+Ierīces identifikators: dkb-7f20c9e4b1
+Klienta paša tālruņa IMEI: 354197082639176
+
+APRAKSTS
+Klients pārdeva bērnu velosipēdu sludinājumu vietnē. Pircēja atsūtīja saiti, kurā it kā jāapstiprina naudas saņemšana. Klients tajā ievadīja kartes datus un kodu no īsziņas 604 718. Trīs minūtes vēlāk viņš saņēma pirmo paziņojumu par maksājumu un uzreiz piezvanīja.
+Viņš jautāja, vai naudu atgūs. Paskaidroju, ka par pirmo maksājumu tiks iesniegts pieprasījums karšu organizācijai, bet rezultātu solīt nevar, jo kodu ievadījis viņš pats. Klients bija satraukts, taču atbildēja skaidri.
+
+VEIKTĀS DARBĪBAS
+Karte bloķēta 19.52. Internetbankas parole atiestatīta, pagaidu parole Kaija-83-osta nosūtīta īsziņā. Jauna karte pasūtīta. Klientam ieteikts vērsties Valsts policijā.
+
+Zvanu pieņēma: Elīna Vanaga, drošības operatore

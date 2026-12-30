@@ -1,0 +1,86 @@
+{
+ "id": "claude-dk-a-22",
+ "country": "dk",
+ "values": [
+  {
+   "start": 29,
+   "end": 47,
+   "kind": "DATE"
+  },
+  {
+   "start": 105,
+   "end": 127,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 198,
+   "end": 211,
+   "kind": "DATE"
+  },
+  {
+   "start": 443,
+   "end": 453,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 466,
+   "end": 477,
+   "kind": "USERNAME"
+  },
+  {
+   "start": 494,
+   "end": 506,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 522,
+   "end": 541,
+   "kind": "CARD"
+  },
+  {
+   "start": 589,
+   "end": 601,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 733,
+   "end": 785,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 789,
+   "end": 802,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 936,
+   "end": 946,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1058,
+   "end": 1070,
+   "kind": "NAME"
+  },
+  {
+   "start": 1087,
+   "end": 1096,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1624,
+   "end": 1658,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1673,
+   "end": 1684,
+   "kind": "PHONE"
+  },
+  {
+   "start": 1701,
+   "end": 1718,
+   "kind": "NAME"
+  }
+ ]
+}

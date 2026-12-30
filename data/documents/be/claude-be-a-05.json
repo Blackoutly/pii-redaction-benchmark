@@ -1,0 +1,111 @@
+{
+ "id": "claude-be-a-05",
+ "country": "be",
+ "values": [
+  {
+   "start": 0,
+   "end": 32,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 33,
+   "end": 66,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 86,
+   "end": 98,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 105,
+   "end": 120,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 226,
+   "end": 237,
+   "kind": "DATE"
+  },
+  {
+   "start": 477,
+   "end": 489,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 575,
+   "end": 592,
+   "kind": "DATE"
+  },
+  {
+   "start": 666,
+   "end": 684,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 705,
+   "end": 717,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 723,
+   "end": 738,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 906,
+   "end": 924,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 945,
+   "end": 957,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 964,
+   "end": 977,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 979,
+   "end": 993,
+   "kind": "NAME"
+  },
+  {
+   "start": 1431,
+   "end": 1450,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1456,
+   "end": 1464,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1503,
+   "end": 1517,
+   "kind": "NAME"
+  },
+  {
+   "start": 1519,
+   "end": 1529,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1535,
+   "end": 1572,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1589,
+   "end": 1606,
+   "kind": "NAME"
+  },
+  {
+   "start": 1607,
+   "end": 1629,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

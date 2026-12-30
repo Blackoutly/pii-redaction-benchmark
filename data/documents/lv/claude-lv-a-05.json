@@ -1,0 +1,126 @@
+{
+ "id": "claude-lv-a-05",
+ "country": "lv",
+ "values": [
+  {
+   "start": 0,
+   "end": 23,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 33,
+   "end": 44,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 54,
+   "end": 67,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 68,
+   "end": 100,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 102,
+   "end": 125,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 135,
+   "end": 146,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 156,
+   "end": 169,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 177,
+   "end": 198,
+   "kind": "DATE"
+  },
+  {
+   "start": 224,
+   "end": 233,
+   "kind": "DATE"
+  },
+  {
+   "start": 349,
+   "end": 367,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 388,
+   "end": 401,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 424,
+   "end": 443,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 444,
+   "end": 460,
+   "kind": "NAME"
+  },
+  {
+   "start": 515,
+   "end": 522,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 845,
+   "end": 854,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 904,
+   "end": 913,
+   "kind": "DATE"
+  },
+  {
+   "start": 1024,
+   "end": 1035,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1063,
+   "end": 1073,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1106,
+   "end": 1116,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1128,
+   "end": 1141,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1193,
+   "end": 1219,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1359,
+   "end": 1387,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1489,
+   "end": 1502,
+   "kind": "NAME"
+  },
+  {
+   "start": 1503,
+   "end": 1522,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "claude-hr-a-23",
+ "country": "hr",
+ "values": [
+  {
+   "start": 44,
+   "end": 58,
+   "kind": "NAME"
+  },
+  {
+   "start": 64,
+   "end": 75,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 82,
+   "end": 95,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 97,
+   "end": 105,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 127,
+   "end": 173,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 313,
+   "end": 318,
+   "kind": "DATE"
+  },
+  {
+   "start": 349,
+   "end": 363,
+   "kind": "DATE"
+  },
+  {
+   "start": 459,
+   "end": 485,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 496,
+   "end": 507,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 541,
+   "end": 551,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 567,
+   "end": 585,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 605,
+   "end": 620,
+   "kind": "NAME"
+  },
+  {
+   "start": 644,
+   "end": 654,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 669,
+   "end": 690,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 744,
+   "end": 776,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 810,
+   "end": 820,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 863,
+   "end": 872,
+   "kind": "PLATE"
+  },
+  {
+   "start": 886,
+   "end": 903,
+   "kind": "VIN"
+  },
+  {
+   "start": 989,
+   "end": 998,
+   "kind": "PLATE"
+  },
+  {
+   "start": 1012,
+   "end": 1029,
+   "kind": "VIN"
+  },
+  {
+   "start": 1045,
+   "end": 1055,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1072,
+   "end": 1083,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1092,
+   "end": 1100,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1126,
+   "end": 1137,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1290,
+   "end": 1298,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1337,
+   "end": 1354,
+   "kind": "DATE"
+  },
+  {
+   "start": 1377,
+   "end": 1385,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1406,
+   "end": 1414,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1650,
+   "end": 1668,
+   "kind": "DATE"
+  },
+  {
+   "start": 1670,
+   "end": 1688,
+   "kind": "DATE"
+  },
+  {
+   "start": 1689,
+   "end": 1700,
+   "kind": "NAME"
+  },
+  {
+   "start": 1713,
+   "end": 1725,
+   "kind": "NAME"
+  },
+  {
+   "start": 1727,
+   "end": 1741,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

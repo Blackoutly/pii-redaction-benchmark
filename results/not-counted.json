@@ -1,0 +1,77 @@
+{
+ "about": "Kinds left out for every program alike, because Blackoutly has no such kind. Fixed on 30 December 2026, before the results of the other programs were seen.",
+ "DocPII": [
+  "city",
+  "country",
+  "state",
+  "time",
+  "date_time",
+  "url"
+ ],
+ "Robust-PII": [
+  "AGE",
+  "NATIONALITY",
+  "GENDER",
+  "MARITAL_STATUS",
+  "PLACE_OF_BIRTH",
+  "URL",
+  "EDUCATIONAL_QUALIFICATION",
+  "BLOOD_TYPE"
+ ],
+ "cv-pii-bench": [
+  "LOCATION",
+  "NATIONALITY",
+  "MARITAL",
+  "GENDER",
+  "URL"
+ ],
+ "PrivacyBench+": [
+  "URL"
+ ],
+ "VESTIGE": [
+  "TIME",
+  "DEMOGRAPHICS_SOCIO",
+  "LIFESTYLE",
+  "GEOLOCATION",
+  "DEMOGRAPHICS_FAMILY_HOUSEHOLD",
+  "INDIRECT_AGE",
+  "QUANTITY",
+  "AGE",
+  "CONTEXT",
+  "INDIRECT_LOCATION",
+  "OTHER",
+  "INDIRECT_FACILITY"
+ ],
+ "DialogPII": [
+  "PERSON_SOCIAL_RELATION",
+  "ORG",
+  "DATETIME",
+  "LOC_CITY",
+  "LOC_COUNTRY",
+  "LOC_OTHER",
+  "QUANTITY",
+  "PRODUCT",
+  "DATETIME_AGE",
+  "MISC",
+  "CODE_URL"
+ ],
+ "Universal NER": [
+  "LOC",
+  "ORG",
+  "OTH"
+ ],
+ "CLARIN-LT": [
+  "ORG",
+  "VALUE",
+  "LOC",
+  "NAT",
+  "TIME",
+  "DURATION",
+  "GENDER",
+  "FAM",
+  "EDU",
+  "AGE",
+  "MAR",
+  "SEX"
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "claude-br-a-07",
+ "country": "br",
+ "values": [
+  {
+   "start": 108,
+   "end": 114,
+   "kind": "DATE"
+  },
+  {
+   "start": 141,
+   "end": 163,
+   "kind": "NAME"
+  },
+  {
+   "start": 169,
+   "end": 183,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 196,
+   "end": 217,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 229,
+   "end": 238,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 290,
+   "end": 352,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 362,
+   "end": 377,
+   "kind": "PHONE"
+  },
+  {
+   "start": 386,
+   "end": 418,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 446,
+   "end": 451,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 481,
+   "end": 510,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 518,
+   "end": 536,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 545,
+   "end": 550,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 576,
+   "end": 582,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 609,
+   "end": 627,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 640,
+   "end": 650,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 675,
+   "end": 688,
+   "kind": "NAME"
+  },
+  {
+   "start": 690,
+   "end": 704,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 709,
+   "end": 719,
+   "kind": "DATE"
+  },
+  {
+   "start": 741,
+   "end": 749,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 751,
+   "end": 762,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 780,
+   "end": 791,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 845,
+   "end": 854,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 883,
+   "end": 903,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 910,
+   "end": 946,
+   "kind": "IBAN"
+  },
+  {
+   "start": 964,
+   "end": 980,
+   "kind": "IBAN"
+  },
+  {
+   "start": 1520,
+   "end": 1539,
+   "kind": "DATE"
+  },
+  {
+   "start": 1540,
+   "end": 1557,
+   "kind": "NAME"
+  },
+  {
+   "start": 1600,
+   "end": 1613,
+   "kind": "NAME"
+  },
+  {
+   "start": 1615,
+   "end": 1632,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

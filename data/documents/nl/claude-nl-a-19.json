@@ -1,0 +1,166 @@
+{
+ "id": "claude-nl-a-19",
+ "country": "nl",
+ "values": [
+  {
+   "start": 0,
+   "end": 44,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 111,
+   "end": 127,
+   "kind": "NAME"
+  },
+  {
+   "start": 143,
+   "end": 153,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 172,
+   "end": 181,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 195,
+   "end": 206,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 233,
+   "end": 243,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 251,
+   "end": 287,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 303,
+   "end": 328,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 344,
+   "end": 356,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 374,
+   "end": 389,
+   "kind": "NAME"
+  },
+  {
+   "start": 391,
+   "end": 402,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 417,
+   "end": 449,
+   "kind": "DATE"
+  },
+  {
+   "start": 479,
+   "end": 503,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 510,
+   "end": 515,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 529,
+   "end": 564,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 592,
+   "end": 603,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 605,
+   "end": 618,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 628,
+   "end": 637,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 656,
+   "end": 662,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 721,
+   "end": 734,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 759,
+   "end": 767,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 784,
+   "end": 794,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 812,
+   "end": 819,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 828,
+   "end": 838,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 856,
+   "end": 875,
+   "kind": "CARD"
+  },
+  {
+   "start": 934,
+   "end": 944,
+   "kind": "DATE"
+  },
+  {
+   "start": 1079,
+   "end": 1089,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1156,
+   "end": 1171,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1173,
+   "end": 1177,
+   "kind": "NAME"
+  },
+  {
+   "start": 1374,
+   "end": 1381,
+   "kind": "DATE"
+  },
+  {
+   "start": 1491,
+   "end": 1502,
+   "kind": "DATE"
+  },
+  {
+   "start": 1503,
+   "end": 1512,
+   "kind": "NAME"
+  }
+ ]
+}

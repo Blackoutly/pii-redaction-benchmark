@@ -1,0 +1,176 @@
+{
+ "id": "claude-no-a-19",
+ "country": "no",
+ "values": [
+  {
+   "start": 45,
+   "end": 70,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 88,
+   "end": 103,
+   "kind": "NAME"
+  },
+  {
+   "start": 117,
+   "end": 127,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 147,
+   "end": 159,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 174,
+   "end": 186,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 222,
+   "end": 228,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 238,
+   "end": 262,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 278,
+   "end": 310,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 326,
+   "end": 336,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 348,
+   "end": 359,
+   "kind": "NAME"
+  },
+  {
+   "start": 361,
+   "end": 368,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 375,
+   "end": 390,
+   "kind": "DATE"
+  },
+  {
+   "start": 420,
+   "end": 452,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 459,
+   "end": 464,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 477,
+   "end": 497,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 510,
+   "end": 535,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 545,
+   "end": 556,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 558,
+   "end": 567,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 617,
+   "end": 630,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 645,
+   "end": 651,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 682,
+   "end": 690,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 703,
+   "end": 711,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 723,
+   "end": 732,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 745,
+   "end": 751,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 757,
+   "end": 766,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 784,
+   "end": 803,
+   "kind": "CARD"
+  },
+  {
+   "start": 827,
+   "end": 846,
+   "kind": "CARD"
+  },
+  {
+   "start": 1056,
+   "end": 1060,
+   "kind": "DATE"
+  },
+  {
+   "start": 1105,
+   "end": 1113,
+   "kind": "NAME"
+  },
+  {
+   "start": 1207,
+   "end": 1215,
+   "kind": "DATE"
+  },
+  {
+   "start": 1266,
+   "end": 1272,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1277,
+   "end": 1290,
+   "kind": "DATE"
+  },
+  {
+   "start": 1409,
+   "end": 1424,
+   "kind": "DATE"
+  },
+  {
+   "start": 1425,
+   "end": 1435,
+   "kind": "NAME"
+  }
+ ]
+}

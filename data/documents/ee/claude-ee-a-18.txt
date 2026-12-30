@@ -1,0 +1,49 @@
+TURVATESTI ARUANNE
+
+Tellija: AS Peipsi Kalatööstus
+Teostaja: Kolmas Tulemüür OÜ
+Testi aeg: 07.–11.09.2026
+Testija: Henri Aasmäe, infoturbe ekspert
+Kontakt: henri@kolmastulemuur.example
+Konfidentsiaalsus: ainult juhatusele
+
+1. ULATUS
+Kontorivõrk, laohaldus, kaugtöö ühendus
+Välja jäeti: külmaruumide juhtimine, tellija soovil
+
+2. LEID A – kriitiline
+Seade: laohalduse server
+IP: 10.4.18.27
+Konto: ladu_admin
+Parool: Ahven2019
+Kuidas leiti: ära arvatud 40 minutiga
+Seis: parandatud testi ajal
+
+3. LEID B – kõrge
+Teenus: kaugtöö ühendus
+Konto: taimi.r, kuulub endisele töötajale
+Parool: taimi1961!
+Tegelikult lahkus: 30.04.2026
+Seis: konto suletud
+
+4. LEID C – keskmine
+Seade: ruuter koosolekuruumis
+MAC: 74:4D:28:C3:6A:91
+Halduskonto: admin-koosolek
+Parool: peipsi peipsi
+Seis: vahetatakse oktoobris
+
+5. ÕNGITSUSKIRI
+Saadeti: 54 töötajale
+Avas lingi: 17
+Sisestas parooli: 6
+Teatas arvutiabile: 9
+
+6. JÄRELDUSED
+Kõige suurem risk ei ole tehnika, vaid see, et lahkujate kontosid ei sulge keegi. Personalitöötaja teatab lahkumisest raamatupidajale, kuid arvutiabi seda infot ei saa. Soovitan panna see kirja lahkumislehele.
+Laohalduse parool oli sama, mis kolm aastat tagasi, sest seda kasutab ka kaalude tarkvara. Kaalude jaoks tehti eraldi konto piiratud õigustega.
+
+7. ANDMETE HÄVITAMINE
+Testi käigus kopeeritud failid kustutati 14.09.2026. Aruande kaks eksemplari anti üle isiklikult.
+
+Vastu võttis: Eero Kaljuvee, IT-juht, eero.kaljuvee@peipsikala.example

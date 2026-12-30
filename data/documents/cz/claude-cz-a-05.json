@@ -1,0 +1,116 @@
+{
+ "id": "claude-cz-a-05",
+ "country": "cz",
+ "values": [
+  {
+   "start": 99,
+   "end": 113,
+   "kind": "DATE"
+  },
+  {
+   "start": 187,
+   "end": 218,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 224,
+   "end": 232,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 238,
+   "end": 248,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 260,
+   "end": 292,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 331,
+   "end": 353,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 359,
+   "end": 367,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 373,
+   "end": 383,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 412,
+   "end": 421,
+   "kind": "DATE"
+  },
+  {
+   "start": 442,
+   "end": 448,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 622,
+   "end": 634,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 755,
+   "end": 784,
+   "kind": "IBAN"
+  },
+  {
+   "start": 868,
+   "end": 886,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 907,
+   "end": 917,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 973,
+   "end": 984,
+   "kind": "DATE"
+  },
+  {
+   "start": 997,
+   "end": 1013,
+   "kind": "DATE"
+  },
+  {
+   "start": 1125,
+   "end": 1137,
+   "kind": "NAME"
+  },
+  {
+   "start": 1139,
+   "end": 1153,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1221,
+   "end": 1248,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 1399,
+   "end": 1408,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1516,
+   "end": 1532,
+   "kind": "NAME"
+  },
+  {
+   "start": 1533,
+   "end": 1543,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

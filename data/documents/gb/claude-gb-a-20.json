@@ -1,0 +1,131 @@
+{
+ "id": "claude-gb-a-20",
+ "country": "gb",
+ "values": [
+  {
+   "start": 0,
+   "end": 28,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 39,
+   "end": 47,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 55,
+   "end": 69,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 87,
+   "end": 98,
+   "kind": "DATE"
+  },
+  {
+   "start": 114,
+   "end": 125,
+   "kind": "NAME"
+  },
+  {
+   "start": 126,
+   "end": 141,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 154,
+   "end": 162,
+   "kind": "PLATE"
+  },
+  {
+   "start": 221,
+   "end": 228,
+   "kind": "NAME"
+  },
+  {
+   "start": 295,
+   "end": 303,
+   "kind": "PLATE"
+  },
+  {
+   "start": 308,
+   "end": 325,
+   "kind": "VIN"
+  },
+  {
+   "start": 367,
+   "end": 383,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 651,
+   "end": 665,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 667,
+   "end": 683,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 765,
+   "end": 773,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 774,
+   "end": 785,
+   "kind": "NAME"
+  },
+  {
+   "start": 858,
+   "end": 865,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 1039,
+   "end": 1045,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1056,
+   "end": 1062,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1069,
+   "end": 1076,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1082,
+   "end": 1101,
+   "kind": "CARD"
+  },
+  {
+   "start": 1163,
+   "end": 1169,
+   "kind": "DATE"
+  },
+  {
+   "start": 1174,
+   "end": 1187,
+   "kind": "PHONE"
+  },
+  {
+   "start": 1300,
+   "end": 1306,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1318,
+   "end": 1337,
+   "kind": "CARD"
+  },
+  {
+   "start": 1429,
+   "end": 1437,
+   "kind": "NAME"
+  }
+ ]
+}

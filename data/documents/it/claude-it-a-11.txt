@@ -1,0 +1,35 @@
+Banca Popolare del Metauro S.p.A.
+Centro antifrodi
+SCHEDA CONTATTO N. AF-26-90417
+
+Operatrice: Noemi Baldelli, addetta antifrode
+Data e ora: 18 settembre 2026, ore 11.02
+Tipo di contatto: chiamata in uscita, avviata dalla banca
+Numero chiamato: +39 338 715 9026
+
+CLIENTE
+Nome: Umberto Giacomelli
+NDG: 61 480 327
+Conto: IT93 I093 7821 9070 0628 4051 973
+Carta: 5183 6294 7025 8140
+Professione: commercialista
+
+IDENTIFICAZIONE DEL CLIENTE
+Parola di riconoscimento: tramontana
+Ultime cifre del PIN telefonico: 27
+Esito: positivo
+
+OPERAZIONE SOTTO ESAME
+Ora | Descrizione | Importo | Stato
+10.47 | bonifico istantaneo a Kevin Zanardi, IT30 P086 1537 8400 0291 5738 604 | 4.900,00 € | sospeso
+10.49 | pagamento con carta, GiraMondo Viaggi S.r.l. | 1.316,50 € | autorizzato
+Indirizzo IP: 151.38.206.117
+Dispositivo: IT-DEV-7b41e0c8 (mai visto prima)
+Codice autorizzativo inserito: 935 206
+
+DICHIARAZIONI
+Il cliente riconosce il pagamento all'agenzia di viaggi, fatto dalla moglie con la carta aggiuntiva 5183 62** **** 4419. Non riconosce il bonifico. Racconta di avere ricevuto un messaggio su un pacco in giacenza e di avere scritto le proprie credenziali nella pagina che si era aperta. Non ha comunicato nulla a voce.
+
+PROVVEDIMENTI
+Bonifico annullato prima dell'esecuzione, nessuna perdita per il cliente. Credenziali revocate alle 11.09; quelle nuove saranno ritirate in filiale con un documento. La carta resta attiva su richiesta del cliente, con il limite giornaliero ridotto a 250 € fino al 25 settembre.
+Il conto del beneficiario risulta già segnalato due volte nel mese di agosto; il caso è stato trasmesso alla direttrice del centro, Marta Olivieri.

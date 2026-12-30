@@ -1,0 +1,121 @@
+{
+ "id": "claude-be-a-14",
+ "country": "be",
+ "values": [
+  {
+   "start": 126,
+   "end": 141,
+   "kind": "DATE"
+  },
+  {
+   "start": 164,
+   "end": 178,
+   "kind": "NAME"
+  },
+  {
+   "start": 180,
+   "end": 195,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 281,
+   "end": 302,
+   "kind": "LOCATION"
+  },
+  {
+   "start": 371,
+   "end": 380,
+   "kind": "PLATE"
+  },
+  {
+   "start": 398,
+   "end": 415,
+   "kind": "VIN"
+  },
+  {
+   "start": 484,
+   "end": 492,
+   "kind": "PLATE"
+  },
+  {
+   "start": 625,
+   "end": 639,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 652,
+   "end": 666,
+   "kind": "NAME"
+  },
+  {
+   "start": 690,
+   "end": 701,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 712,
+   "end": 725,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 754,
+   "end": 764,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 785,
+   "end": 795,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 999,
+   "end": 1015,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1044,
+   "end": 1055,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1121,
+   "end": 1162,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 1211,
+   "end": 1217,
+   "kind": "NAME"
+  },
+  {
+   "start": 1243,
+   "end": 1291,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1406,
+   "end": 1412,
+   "kind": "BELIEF"
+  },
+  {
+   "start": 1536,
+   "end": 1557,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1587,
+   "end": 1595,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1596,
+   "end": 1611,
+   "kind": "NAME"
+  },
+  {
+   "start": 1674,
+   "end": 1684,
+   "kind": "NAME"
+  }
+ ]
+}

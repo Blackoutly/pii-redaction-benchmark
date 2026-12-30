@@ -1,0 +1,146 @@
+{
+ "id": "claude-sk-a-19",
+ "country": "sk",
+ "values": [
+  {
+   "start": 84,
+   "end": 95,
+   "kind": "NAME"
+  },
+  {
+   "start": 125,
+   "end": 132,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 143,
+   "end": 153,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 158,
+   "end": 168,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 179,
+   "end": 200,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 219,
+   "end": 230,
+   "kind": "NAME"
+  },
+  {
+   "start": 237,
+   "end": 249,
+   "kind": "PHONE"
+  },
+  {
+   "start": 273,
+   "end": 285,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 308,
+   "end": 318,
+   "kind": "DATE"
+  },
+  {
+   "start": 403,
+   "end": 434,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 436,
+   "end": 441,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 507,
+   "end": 518,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 527,
+   "end": 542,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 554,
+   "end": 563,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 612,
+   "end": 625,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 661,
+   "end": 667,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 884,
+   "end": 889,
+   "kind": "NAME"
+  },
+  {
+   "start": 935,
+   "end": 948,
+   "kind": "NAME"
+  },
+  {
+   "start": 950,
+   "end": 973,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1110,
+   "end": 1117,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1140,
+   "end": 1147,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1173,
+   "end": 1192,
+   "kind": "CARD"
+  },
+  {
+   "start": 1282,
+   "end": 1288,
+   "kind": "DATE"
+  },
+  {
+   "start": 1299,
+   "end": 1306,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1307,
+   "end": 1316,
+   "kind": "NAME"
+  },
+  {
+   "start": 1394,
+   "end": 1403,
+   "kind": "NAME"
+  },
+  {
+   "start": 1405,
+   "end": 1425,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1427,
+   "end": 1437,
+   "kind": "DATE"
+  }
+ ]
+}

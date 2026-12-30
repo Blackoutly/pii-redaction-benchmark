@@ -1,0 +1,161 @@
+{
+ "id": "claude-ua-a-19",
+ "country": "ua",
+ "values": [
+  {
+   "start": 0,
+   "end": 38,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 146,
+   "end": 156,
+   "kind": "DATE"
+  },
+  {
+   "start": 173,
+   "end": 198,
+   "kind": "NAME"
+  },
+  {
+   "start": 216,
+   "end": 226,
+   "kind": "BIRTH_DATE"
+  },
+  {
+   "start": 257,
+   "end": 266,
+   "kind": "ID_DOCUMENT"
+  },
+  {
+   "start": 281,
+   "end": 295,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 339,
+   "end": 343,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 369,
+   "end": 375,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 419,
+   "end": 430,
+   "kind": "BIOMETRIC"
+  },
+  {
+   "start": 439,
+   "end": 449,
+   "kind": "DATE"
+  },
+  {
+   "start": 481,
+   "end": 525,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 531,
+   "end": 536,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 548,
+   "end": 569,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 571,
+   "end": 582,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 589,
+   "end": 599,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 601,
+   "end": 610,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 620,
+   "end": 643,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 661,
+   "end": 673,
+   "kind": "PATIENT_NO"
+  },
+  {
+   "start": 705,
+   "end": 715,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 726,
+   "end": 736,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 762,
+   "end": 771,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 782,
+   "end": 791,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 807,
+   "end": 816,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 827,
+   "end": 836,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 872,
+   "end": 881,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 892,
+   "end": 897,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 910,
+   "end": 920,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1208,
+   "end": 1216,
+   "kind": "HEALTH"
+  },
+  {
+   "start": 1264,
+   "end": 1283,
+   "kind": "CARD"
+  },
+  {
+   "start": 1482,
+   "end": 1497,
+   "kind": "NAME"
+  },
+  {
+   "start": 1499,
+   "end": 1515,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

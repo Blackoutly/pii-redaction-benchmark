@@ -1,0 +1,106 @@
+{
+ "id": "claude-lv-a-11",
+ "country": "lv",
+ "values": [
+  {
+   "start": 0,
+   "end": 25,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 108,
+   "end": 119,
+   "kind": "DATE"
+  },
+  {
+   "start": 195,
+   "end": 209,
+   "kind": "NAME"
+  },
+  {
+   "start": 226,
+   "end": 238,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 264,
+   "end": 279,
+   "kind": "PHONE"
+  },
+  {
+   "start": 294,
+   "end": 310,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 368,
+   "end": 390,
+   "kind": "SECRET"
+  },
+  {
+   "start": 414,
+   "end": 440,
+   "kind": "IBAN"
+  },
+  {
+   "start": 448,
+   "end": 467,
+   "kind": "CARD"
+  },
+  {
+   "start": 493,
+   "end": 505,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 537,
+   "end": 547,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 601,
+   "end": 611,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 650,
+   "end": 660,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 719,
+   "end": 732,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 757,
+   "end": 771,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 799,
+   "end": 814,
+   "kind": "TECH_ID"
+  },
+  {
+   "start": 998,
+   "end": 1005,
+   "kind": "SECRET"
+  },
+  {
+   "start": 1400,
+   "end": 1413,
+   "kind": "SECRET"
+  },
+  {
+   "start": 1513,
+   "end": 1525,
+   "kind": "NAME"
+  },
+  {
+   "start": 1527,
+   "end": 1545,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "claude-lt-a-13",
+ "country": "lt",
+ "values": [
+  {
+   "start": 146,
+   "end": 160,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 168,
+   "end": 177,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 184,
+   "end": 195,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 216,
+   "end": 230,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 240,
+   "end": 277,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 301,
+   "end": 322,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 324,
+   "end": 343,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 344,
+   "end": 361,
+   "kind": "NAME"
+  },
+  {
+   "start": 367,
+   "end": 382,
+   "kind": "PHONE"
+  },
+  {
+   "start": 391,
+   "end": 419,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 466,
+   "end": 484,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 494,
+   "end": 504,
+   "kind": "DATE"
+  },
+  {
+   "start": 530,
+   "end": 548,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 558,
+   "end": 568,
+   "kind": "DATE"
+  },
+  {
+   "start": 770,
+   "end": 782,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 801,
+   "end": 813,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 832,
+   "end": 844,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 855,
+   "end": 879,
+   "kind": "IBAN"
+  },
+  {
+   "start": 977,
+   "end": 990,
+   "kind": "DATE"
+  },
+  {
+   "start": 1012,
+   "end": 1030,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1031,
+   "end": 1051,
+   "kind": "NAME"
+  },
+  {
+   "start": 1492,
+   "end": 1502,
+   "kind": "DATE"
+  },
+  {
+   "start": 1517,
+   "end": 1526,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1527,
+   "end": 1554,
+   "kind": "NAME"
+  }
+ ]
+}

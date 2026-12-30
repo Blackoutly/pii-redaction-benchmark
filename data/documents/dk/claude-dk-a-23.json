@@ -1,0 +1,176 @@
+{
+ "id": "claude-dk-a-23",
+ "country": "dk",
+ "values": [
+  {
+   "start": 46,
+   "end": 61,
+   "kind": "NAME"
+  },
+  {
+   "start": 71,
+   "end": 82,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 84,
+   "end": 122,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 131,
+   "end": 137,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 172,
+   "end": 185,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 186,
+   "end": 200,
+   "kind": "NAME"
+  },
+  {
+   "start": 274,
+   "end": 278,
+   "kind": "DATE"
+  },
+  {
+   "start": 459,
+   "end": 480,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 482,
+   "end": 493,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 536,
+   "end": 554,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 556,
+   "end": 566,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 590,
+   "end": 602,
+   "kind": "NAME"
+  },
+  {
+   "start": 604,
+   "end": 614,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 621,
+   "end": 632,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 674,
+   "end": 705,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 720,
+   "end": 735,
+   "kind": "DATE"
+  },
+  {
+   "start": 752,
+   "end": 762,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 788,
+   "end": 797,
+   "kind": "PLATE"
+  },
+  {
+   "start": 810,
+   "end": 823,
+   "kind": "VIN"
+  },
+  {
+   "start": 845,
+   "end": 855,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 880,
+   "end": 889,
+   "kind": "PLATE"
+  },
+  {
+   "start": 902,
+   "end": 919,
+   "kind": "VIN"
+  },
+  {
+   "start": 980,
+   "end": 992,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1022,
+   "end": 1031,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1068,
+   "end": 1080,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1106,
+   "end": 1116,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1185,
+   "end": 1195,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1259,
+   "end": 1268,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1306,
+   "end": 1315,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1349,
+   "end": 1368,
+   "kind": "DATE"
+  },
+  {
+   "start": 1547,
+   "end": 1557,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1668,
+   "end": 1686,
+   "kind": "DATE"
+  },
+  {
+   "start": 1698,
+   "end": 1718,
+   "kind": "DATE"
+  },
+  {
+   "start": 1719,
+   "end": 1731,
+   "kind": "NAME"
+  }
+ ]
+}

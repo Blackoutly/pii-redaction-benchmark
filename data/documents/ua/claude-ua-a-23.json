@@ -1,0 +1,156 @@
+{
+ "id": "claude-ua-a-23",
+ "country": "ua",
+ "values": [
+  {
+   "start": 106,
+   "end": 125,
+   "kind": "DATE"
+  },
+  {
+   "start": 137,
+   "end": 164,
+   "kind": "NAME"
+  },
+  {
+   "start": 173,
+   "end": 183,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 206,
+   "end": 224,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 238,
+   "end": 256,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 257,
+   "end": 281,
+   "kind": "NAME"
+  },
+  {
+   "start": 298,
+   "end": 307,
+   "kind": "DATE"
+  },
+  {
+   "start": 384,
+   "end": 400,
+   "kind": "DATE"
+  },
+  {
+   "start": 491,
+   "end": 506,
+   "kind": "DATE"
+  },
+  {
+   "start": 555,
+   "end": 565,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 676,
+   "end": 689,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 808,
+   "end": 830,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 842,
+   "end": 852,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 868,
+   "end": 886,
+   "kind": "DATE"
+  },
+  {
+   "start": 913,
+   "end": 923,
+   "kind": "PLATE"
+  },
+  {
+   "start": 929,
+   "end": 946,
+   "kind": "VIN"
+  },
+  {
+   "start": 1018,
+   "end": 1028,
+   "kind": "PLATE"
+  },
+  {
+   "start": 1034,
+   "end": 1051,
+   "kind": "VIN"
+  },
+  {
+   "start": 1132,
+   "end": 1143,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1156,
+   "end": 1165,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1175,
+   "end": 1187,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1210,
+   "end": 1237,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 1240,
+   "end": 1254,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1278,
+   "end": 1288,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1326,
+   "end": 1344,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1346,
+   "end": 1360,
+   "kind": "NAME"
+  },
+  {
+   "start": 1363,
+   "end": 1386,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1460,
+   "end": 1469,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1758,
+   "end": 1768,
+   "kind": "NAME"
+  },
+  {
+   "start": 1778,
+   "end": 1789,
+   "kind": "NAME"
+  }
+ ]
+}

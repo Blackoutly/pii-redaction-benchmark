@@ -1,0 +1,171 @@
+{
+ "id": "claude-de-a-23",
+ "country": "de",
+ "values": [
+  {
+   "start": 57,
+   "end": 69,
+   "kind": "NAME"
+  },
+  {
+   "start": 71,
+   "end": 88,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 100,
+   "end": 114,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 142,
+   "end": 157,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 168,
+   "end": 211,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 251,
+   "end": 269,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 270,
+   "end": 287,
+   "kind": "NAME"
+  },
+  {
+   "start": 361,
+   "end": 367,
+   "kind": "NAME"
+  },
+  {
+   "start": 445,
+   "end": 449,
+   "kind": "DATE"
+  },
+  {
+   "start": 557,
+   "end": 587,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 596,
+   "end": 604,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 651,
+   "end": 669,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 675,
+   "end": 682,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 709,
+   "end": 721,
+   "kind": "NAME"
+  },
+  {
+   "start": 732,
+   "end": 739,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 759,
+   "end": 767,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 798,
+   "end": 805,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 895,
+   "end": 900,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 957,
+   "end": 966,
+   "kind": "PLATE"
+  },
+  {
+   "start": 986,
+   "end": 1003,
+   "kind": "VIN"
+  },
+  {
+   "start": 1014,
+   "end": 1028,
+   "kind": "DATE"
+  },
+  {
+   "start": 1058,
+   "end": 1065,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1125,
+   "end": 1135,
+   "kind": "PLATE"
+  },
+  {
+   "start": 1155,
+   "end": 1172,
+   "kind": "VIN"
+  },
+  {
+   "start": 1284,
+   "end": 1289,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 1300,
+   "end": 1307,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1337,
+   "end": 1349,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1385,
+   "end": 1390,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1436,
+   "end": 1441,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1455,
+   "end": 1471,
+   "kind": "DATE"
+  },
+  {
+   "start": 1616,
+   "end": 1631,
+   "kind": "DATE"
+  },
+  {
+   "start": 1712,
+   "end": 1729,
+   "kind": "DATE"
+  },
+  {
+   "start": 1733,
+   "end": 1739,
+   "kind": "NAME"
+  }
+ ]
+}

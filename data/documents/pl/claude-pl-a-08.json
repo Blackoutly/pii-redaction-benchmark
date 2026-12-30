@@ -1,0 +1,151 @@
+{
+ "id": "claude-pl-a-08",
+ "country": "pl",
+ "values": [
+  {
+   "start": 83,
+   "end": 104,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 110,
+   "end": 120,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 128,
+   "end": 137,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 157,
+   "end": 189,
+   "kind": "IBAN"
+  },
+  {
+   "start": 201,
+   "end": 213,
+   "kind": "PHONE"
+  },
+  {
+   "start": 230,
+   "end": 274,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 280,
+   "end": 293,
+   "kind": "VAT_CODE"
+  },
+  {
+   "start": 301,
+   "end": 310,
+   "kind": "COMPANY_CODE"
+  },
+  {
+   "start": 323,
+   "end": 333,
+   "kind": "CUSTOMER_NO"
+  },
+  {
+   "start": 344,
+   "end": 380,
+   "kind": "ADDRESS"
+  },
+  {
+   "start": 400,
+   "end": 418,
+   "kind": "NAME"
+  },
+  {
+   "start": 420,
+   "end": 438,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 457,
+   "end": 489,
+   "kind": "EMAIL"
+  },
+  {
+   "start": 521,
+   "end": 555,
+   "kind": "IBAN"
+  },
+  {
+   "start": 596,
+   "end": 608,
+   "kind": "PHONE"
+  },
+  {
+   "start": 627,
+   "end": 635,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 636,
+   "end": 651,
+   "kind": "PHONE"
+  },
+  {
+   "start": 675,
+   "end": 683,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 684,
+   "end": 695,
+   "kind": "PHONE"
+  },
+  {
+   "start": 716,
+   "end": 723,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 751,
+   "end": 761,
+   "kind": "DATE"
+  },
+  {
+   "start": 888,
+   "end": 897,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 986,
+   "end": 990,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1093,
+   "end": 1101,
+   "kind": "DATE"
+  },
+  {
+   "start": 1243,
+   "end": 1253,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 1520,
+   "end": 1530,
+   "kind": "DATE"
+  },
+  {
+   "start": 1544,
+   "end": 1558,
+   "kind": "NAME"
+  },
+  {
+   "start": 1573,
+   "end": 1588,
+   "kind": "NAME"
+  },
+  {
+   "start": 1590,
+   "end": 1617,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

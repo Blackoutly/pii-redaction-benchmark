@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these documents or results, please name them like this."
+title: "PII redaction benchmark"
+type: dataset
+authors:
+  - name: "Blackoutly"
+    website: "https://blackoutly.com"
+version: "1.0.0"
+license: CC-BY-4.0
+url: "https://blackoutly.com"

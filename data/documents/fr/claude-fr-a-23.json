@@ -1,0 +1,161 @@
+{
+ "id": "claude-fr-a-23",
+ "country": "fr",
+ "values": [
+  {
+   "start": 141,
+   "end": 159,
+   "kind": "NAME"
+  },
+  {
+   "start": 161,
+   "end": 169,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 174,
+   "end": 195,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 207,
+   "end": 232,
+   "kind": "NAME"
+  },
+  {
+   "start": 234,
+   "end": 248,
+   "kind": "JOB_TITLE"
+  },
+  {
+   "start": 253,
+   "end": 274,
+   "kind": "PERSONAL_CODE"
+  },
+  {
+   "start": 332,
+   "end": 348,
+   "kind": "DATE"
+  },
+  {
+   "start": 430,
+   "end": 434,
+   "kind": "DATE"
+  },
+  {
+   "start": 610,
+   "end": 617,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 638,
+   "end": 645,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 675,
+   "end": 680,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 718,
+   "end": 734,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 744,
+   "end": 752,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 788,
+   "end": 804,
+   "kind": "PROPERTY"
+  },
+  {
+   "start": 848,
+   "end": 857,
+   "kind": "PLATE"
+  },
+  {
+   "start": 865,
+   "end": 882,
+   "kind": "VIN"
+  },
+  {
+   "start": 909,
+   "end": 918,
+   "kind": "PLATE"
+  },
+  {
+   "start": 926,
+   "end": 943,
+   "kind": "VIN"
+  },
+  {
+   "start": 1002,
+   "end": 1015,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1018,
+   "end": 1023,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1062,
+   "end": 1074,
+   "kind": "INVESTOR_ID"
+  },
+  {
+   "start": 1099,
+   "end": 1119,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 1122,
+   "end": 1133,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1134,
+   "end": 1153,
+   "kind": "COMPANY"
+  },
+  {
+   "start": 1156,
+   "end": 1167,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1233,
+   "end": 1251,
+   "kind": "CUSTOMS"
+  },
+  {
+   "start": 1254,
+   "end": 1261,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1271,
+   "end": 1284,
+   "kind": "NAME"
+  },
+  {
+   "start": 1294,
+   "end": 1310,
+   "kind": "AMOUNT"
+  },
+  {
+   "start": 1833,
+   "end": 1849,
+   "kind": "NAME"
+  },
+  {
+   "start": 1851,
+   "end": 1861,
+   "kind": "JOB_TITLE"
+  }
+ ]
+}

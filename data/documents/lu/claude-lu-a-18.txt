@@ -1,0 +1,29 @@
+RAPPORT DE TEST D'INTRUSION - version de travail
+Client : Fiduciaire Wark & Associés S.à r.l.
+Réalisé par : Cryptalis S.A.
+Testeur : Kevin Stoffel, auditeur sécurité , k.stoffel@cryptalis.example
+Période : du 9 au 13 nov. 2026
+Contact client : Corinne Dostert, responsable informatique, cdostert@wark-associes.example
+
+1. Périmetre
+Réseau interne, wifi visiteurs, messagerie. Le serveur de paie etait exclu à la demande du client.
+Poste du testeur : 192.168.44.207, MAC F0-9F-C2-3A-7D-61
+
+2. Comptes compromis
+Identifiant | Fonction | Mot de passe trouvé | Méthode
+cdostert | responsable informatique | non trouvé | -
+p.wark | associé | Vianden1974 | dictionnaire, 6 min
+accueil | compte partagé | Bienvenue! | affiché sur l'ecran
+scan_hp | imprimante | admin-hp07 | mot de passe d'usine
+
+3. Constats
+C1 (critique) Clé d'accès au stockage en ligne dans un script lisible par tous : LWK9-f72hQe-0sXb84. A révoquer immédiatement, fait le 10/11 a 17h40 .
+C2 (élevé) Wifi visiteurs non séparé du réseau interne. Depuis le parking j'ai atteint le serveur 192.168.44.12 sans rien forcer.
+C3 (moyen) Téléphone de service sans verrouillage, IMEI 354182096372451, oublié en salle de réunion.
+C4 (faible) Certificat de la messagerie expirant dans 19 jours.
+
+4. Remarques
+M. Wark a été prévenu de vive voix, son mot de passe servait aussi pour sa messagerie privée. Sur 31 personnes ayant reçu le faux courriel, 8 ont cliqué et 3 ont saisi leurs identifiants ; leurs noms ne figurent pas ici, conformement à la convention. Personne n'a alerté le service informatique avant le lendemain matin.
+Une nouvelle vérification est proposée en janvier 2027, uniquement sur C1 et C2. Toutes les données copiées pendant le test seront éffacées sous 30 jours.
+
+K. Stoffel

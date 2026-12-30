@@ -1,0 +1,27 @@
+CONTRAT D'AGENCE COMMERCIALE
+
+1. Parties
+La société Conserverie de la Pointe SAS, SIREN 782 047 195, TVA FR75 782 047 195, dont le siège est quai du Rosmeur, 29100 Douarnenez, représentée par Madame Nolwenn Kersauzon, directrice des ventes, ci-après le mandant.
+Monsieur Tanguy Obermeyer, agent commercial, inscrit au registre spécial de Colmar, SIREN 395 172 687, TVA FR78 395 172 687, ci-après l'agent.
+
+2. Mission
+L'agent visite les épiceries fines d'Alsace, de Moselle et du pays de Bade. Il négocie au nom du mandant, mais chaque commande n'engage celui-ci qu'après confirmation. Les supermarchés sont exclus de la mission.
+
+3. Rémunération
+Treize pour cent du montant hors taxes des commandes livrées et payées. Le mandant arrête le compte à la fin de chaque trimestre et vire la somme sous quinze jours au compte FR76 1783 9004 1206 2817 3950 432.
+
+4. Échantillons
+Le mandant remet à l'agent quarante coffrets, d'une valeur de 1 120 €, non facturés. Certains contiennent du piment importé du Mexique sous la déclaration 26FR00127480N3F7J4, numéro que des clients allemands demandent parfois à connaître. Le numéro EORI du mandant est le FR78204719500427.
+
+5. Information
+Un point téléphonique a lieu chaque lundi. Les commandes sont transmises à commandes@conserverie-pointe.example le jour même.
+
+6. Exclusivité
+L'agent peut représenter d'autres maisons, sauf des conserveries de poisson. Il représente déjà un moutardier et un biscuitier.
+
+7. Durée et fin
+Le contrat commence le 2 mars 2026 pour une durée indéterminée. Le préavis est d'un mois la première année, de deux la deuxième, de trois ensuite. En cas de rupture sans faute, l'agent touche une indemnité égale à deux années de commissions.
+
+Fait à Douarnenez, le 13 février 2026.
+
+N. Kersauzon                    T. Obermeyer
