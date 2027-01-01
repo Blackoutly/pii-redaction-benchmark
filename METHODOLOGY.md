@@ -51,7 +51,7 @@ Every document was turned into images three times, by a program: scanned well, m
 
 - We measured our own program. That is why the method and the figures are public.
 - The documents of our final set were written by AI (Claude), and all the data in them is made up.
-- The final set was measured five times, but the program was not corrected by its errors.
+- The final set was measured six times, but the program was not corrected by its errors.
 - One half of REDACT was used to improve our rules and AI. The other half was measured.
 - One half of PrivacyBench+ and of Universal NER was used to improve our rules. The other half was measured.
 - Blackoutly's AI add-on is built on the bards.ai model and trained further.

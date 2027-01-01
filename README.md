@@ -52,16 +52,18 @@ Every row of the table above has the same weight. The kinds that all five progra
 | The lower, the better | Blackoutly with AI | Blackoutly without AI | bards.ai v3 | OpenAI Privacy Filter | Microsoft Presidio |
 |---|---:|---:|---:|---:|---:|
 | Seconds per document (about 240 words) | 0.34 | 0.21 | 0.19 | 0.25 | **0.03** |
-| Wrong suggestions per 100 documents, our final measurement | 73 | **45** | 47 | 79 | 588 |
+| Wrong suggestions per 100 documents, our final measurement | 72 | **45** | 47 | 79 | 588 |
 
 ### Blackoutly in our final measurement
 
 | Documents | Main kinds, without AI | Main kinds, with AI | All kinds, without AI | All kinds, with AI |
 |---|---:|---:|---:|---:|
 | Digital (PDF with text) | 93.7% | 97.7% | 85.2% | 91.5% |
-| Scanned well | 93.2% | 97.5% | 84.3% | 90.9% |
-| Scanned moderately well | 91.8% | 96.6% | 83.0% | 89.9% |
-| Scanned poorly | 73.0% | 81.8% | 64.3% | 73.8% |
+| Scanned well | 93.2% | 97.6% | 84.3% | 90.9% |
+| Scanned moderately well | 92.5% | 96.9% | 83.6% | 90.3% |
+| Scanned poorly | 89.6% | 95.9% | 79.6% | 88.1% |
+
+The scans are our own digital documents damaged by a computer, not real paper. In **316 real old papers** (index cards and letters from the first half and the middle of the 20th century, registration forms from the United States) Blackoutly with AI found **64.2%** of the data of all kinds, and 52.3% without AI. These documents come from other public sets and are not published here.
 
 <details>
 <summary>By kind of data, digital documents</summary>
@@ -74,16 +76,16 @@ Every row of the table above has the same weight. The kinds that all five progra
 | Personal ID code * | 730 | 100.0% | 100.0% |
 | Phone number * | 593 | 89.7% | 98.8% |
 | Identity document number * | 451 | 93.3% | 97.6% |
-| Date of birth * | 408 | 94.6% | 96.1% |
+| Date of birth * | 408 | 94.9% | 96.1% |
 | E-mail address * | 366 | 100.0% | 100.0% |
 | Company registration number * | 365 | 87.7% | 97.3% |
 | VAT number * | 361 | 99.4% | 99.7% |
 | Bank account * | 345 | 99.1% | 99.7% |
-| Payment card * | 330 | 98.2% | 99.1% |
+| Payment card * | 330 | 99.1% | 99.4% |
 | Job title | 3,490 | 62.4% | 76.7% |
 | Amount of money | 3,389 | 97.7% | 97.7% |
 | Health data | 1,940 | 68.5% | 81.3% |
-| Account or customer number | 765 | 77.1% | 84.8% |
+| Account or customer number | 765 | 77.1% | 84.7% |
 | Vehicle | 716 | 96.1% | 98.2% |
 | Biometric data | 559 | 77.1% | 79.8% |
 | Password or access key | 507 | 74.0% | 81.9% |
@@ -106,6 +108,7 @@ Every new measurement is a separate commit and a release, so earlier results sta
 
 | Date | Blackoutly version | Main kinds with AI, digital | Main kinds with AI, scanned poorly | What changed |
 |---|---|---:|---:|---|
+| 2026-12-31 | 2027.1.0 | 97.7% | 95.9% | First public release. Crooked and grey scans are straightened and cleaned before reading. Measured before the version number was changed from 2026.1.0 |
 | 2026-12-30 | 2026.1.0, before release | 97.7% | 81.8% | First published measurement |
 
 Only results measured in the same way can be compared. If the documents or the way of counting change, the last column says so.
@@ -114,7 +117,7 @@ Only results measured in the same way can be compared. If the documents or the w
 
 - Our final set was made by us, and almost all of its kinds are ones Blackoutly looks for and some of them other programs do not, so it favours our program.
 - Our final set has no documents from Canada, Iceland, Russia or the United States. Blackoutly looks for the data of these countries too, but they are still in beta.
-- We measured with it five times, but did not correct the program by its errors.
+- We measured with it six times, but did not correct the program by its errors.
 - Made-up documents are tidier than real ones. In real documents, above all in old scans, less is found.
 - bards.ai, OpenAI Privacy Filter and Presidio find personal data in text. They are not whole programs for removing it from a document.
 - In PrivacyBench+ messages, DocPII, Universal NER and, by a hair, Robust-PII, another program did better than ours.

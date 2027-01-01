@@ -1,8 +1,8 @@
 dataset,program,counted,texts,values,found,percent
-Final measurement (ours),Blackoutly with AI,all kinds,1242,24424,22338,91.5
-Final measurement (ours),Blackoutly with AI,main kinds,1242,10891,10641,97.7
-Final measurement (ours),Blackoutly without AI,all kinds,1242,24424,20807,85.2
-Final measurement (ours),Blackoutly without AI,main kinds,1242,10891,10205,93.7
+Final measurement (ours),Blackoutly with AI,all kinds,1242,24424,22339,91.5
+Final measurement (ours),Blackoutly with AI,main kinds,1242,10891,10642,97.7
+Final measurement (ours),Blackoutly without AI,all kinds,1242,24424,20812,85.2
+Final measurement (ours),Blackoutly without AI,main kinds,1242,10891,10210,93.7
 Final measurement (ours),bards.ai v3,all kinds,1242,24424,13238,54.2
 Final measurement (ours),bards.ai v3,main kinds,1242,10891,9780,89.8
 Final measurement (ours),OpenAI Privacy Filter,all kinds,1242,24424,8947,36.6
