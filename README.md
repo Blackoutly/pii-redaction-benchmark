@@ -11,7 +11,7 @@ Published by [Blackoutly](https://blackoutly.com), a Windows program that remove
 | Scans of the same documents | 3,726: each one scanned well, moderately well and poorly |
 | Published here | 74 documents (6%): text, labels, PDF and three scans of each |
 | Other authors' sets measured | 9 |
-| Measured | 29–30 December 2026, on one computer, without the internet |
+| Measured | 29–31 December 2026, on one computer, without the internet |
 
 **Every person, company, number and event in the documents is made up.** The documents were written by AI (Claude) from our instructions.
 

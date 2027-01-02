@@ -26,7 +26,7 @@ The sets of other authors also mark what Blackoutly does not look for: age, sex,
 | OpenAI Privacy Filter | openai/privacy-filter | default settings |
 | Microsoft Presidio | 2.2.366 | small spaCy models, score of at least 0.35, card recognizer switched on for every language |
 
-Everything was measured on one computer on 29–30 December 2026. No text was sent to the internet.
+Everything was measured on one computer on 29–31 December 2026. No text was sent to the internet.
 
 ## Wrong suggestions
 
